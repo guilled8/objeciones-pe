@@ -1,0 +1,1344 @@
+{
+  "version_esquema": "1.0",
+  "id": "caso-03-cruce-los-molles",
+  "titulo": "El cruce de Los Molles",
+  "ficticio": true,
+  "nivel": "avanzado",
+  "calificacion": "Homicidio culposo (art. 111 del Código Penal)",
+  "rol_usuario": "defensa",
+  "hechos": [
+    "El 3 de julio de 2025, hacia las 18:20, Elena Ramos Chávez, contadora de 41 años, conducía su auto por la avenida Los Molles, en el distrito ficticio de Puerto Sereno. Lloviznaba y la pista estaba húmeda. El límite señalizado era de 40 km/h.",
+    "Cerca del cruce con la calle Las Gaviotas, el auto atropelló a Teodoro Ñahui Paz, de 67 años, que cruzaba la avenida. Falleció esa noche en el hospital.",
+    "El cuerpo quedó a doce metros del paso peatonal. El semáforo del cruce estaba en luz ámbar intermitente.",
+    "Ramos se detuvo, pidió una ambulancia y esperó a la policía. Su prueba de alcohol fue negativa."
+  ],
+  "puntos_controvertidos": [
+    "A qué velocidad iba el auto: la pericia da un rango de 46 a 58 km/h.",
+    "Si el peatón cruzó por el paso peatonal o fuera de él.",
+    "Si Ramos usaba el celular mientras conducía.",
+    "Si el atropello se habría evitado conduciendo a 40 km/h."
+  ],
+  "teorias": {
+    "fiscalia": {
+      "relato": "Elena Ramos conducía por encima del límite, con la pista mojada y distraída con el celular. Por eso no vio a tiempo a Teodoro Ñahui y le causó la muerte.",
+      "proposiciones": [
+        "El auto superaba los 40 km/h permitidos.",
+        "La pista húmeda y la llovizna exigían más cuidado.",
+        "Una testigo vio que el auto venía rápido.",
+        "El celular de Ramos estaba encendido."
+      ],
+      "debilidades": [
+        "La pericia da un rango y no una velocidad exacta.",
+        "Nadie vio a Ramos con el celular en la mano.",
+        "El cuerpo quedó fuera del paso peatonal."
+      ]
+    },
+    "defensa": {
+      "relato": "Teodoro Ñahui cruzó de improviso, fuera del paso peatonal y con poca luz. Elena Ramos iba atenta y frenó apenas lo vio. El accidente no se habría evitado aunque fuera más despacio.",
+      "proposiciones": [
+        "El cuerpo quedó a doce metros del paso peatonal.",
+        "El celular iba en el soporte, como mapa.",
+        "Había poca luz en ese tramo.",
+        "El peatón fue visible recién a unos veinticinco metros."
+      ],
+      "debilidades": [
+        "Incluso el mínimo del rango supera el límite de velocidad.",
+        "El pasajero que la respalda es su amigo.",
+        "Ramos admitió que conocía la zona."
+      ]
+    }
+  },
+  "declarantes": [
+    {
+      "id": "ramos",
+      "nombre": "Elena Ramos Chávez",
+      "condicion": "acusado",
+      "ofrecido_por": null,
+      "descripcion": "Contadora, 41 años. Conducía el auto. Aceptó declarar en juicio."
+    },
+    {
+      "id": "ticona",
+      "nombre": "Carmen Ticona Apaza",
+      "condicion": "testigo",
+      "ofrecido_por": "fiscalia",
+      "descripcion": "Vendedora ambulante que trabajaba cerca del cruce."
+    },
+    {
+      "id": "huerta",
+      "nombre": "Dante Huerta Lazo",
+      "condicion": "testigo",
+      "ofrecido_por": "fiscalia",
+      "descripcion": "Suboficial de la Policía Nacional que llegó al lugar y redactó el acta."
+    },
+    {
+      "id": "solano",
+      "nombre": "Víctor Solano Prieto",
+      "condicion": "perito",
+      "ofrecido_por": "fiscalia",
+      "descripcion": "Perito en accidentes de tránsito."
+    },
+    {
+      "id": "rosas",
+      "nombre": "Iván Rosas Medrano",
+      "condicion": "testigo",
+      "ofrecido_por": "defensa",
+      "descripcion": "Amigo de la acusada. Iba en el asiento del copiloto."
+    }
+  ],
+  "declaraciones_previas": [
+    {
+      "id": "declaracion-ramos",
+      "declarante": "ramos",
+      "documento": "Declaración ante la Fiscalía, con presencia de su abogado",
+      "fecha": "2025-07-08",
+      "fragmentos": [
+        {
+          "id": "ramos-velocidad",
+          "texto": "Iba a cuarenta y pico, no estaba mirando el velocímetro. Apenas lo vi, frené."
+        },
+        {
+          "id": "ramos-zona",
+          "texto": "Paso por ahí casi todos los días. El señor salió de entre dos autos estacionados."
+        }
+      ]
+    },
+    {
+      "id": "declaracion-ticona",
+      "declarante": "ticona",
+      "documento": "Declaración ante la Fiscalía",
+      "fecha": "2025-07-05",
+      "fragmentos": [
+        {
+          "id": "ticona-velocidad",
+          "texto": "El carro venía rápido, pero no sabría decirle a cuánto. Yo no manejo."
+        },
+        {
+          "id": "ticona-semaforo",
+          "texto": "El semáforo estaba en ámbar, prendiendo y apagando. Así estaba desde la mañana."
+        }
+      ]
+    },
+    {
+      "id": "acta-huerta",
+      "declarante": "huerta",
+      "documento": "Acta de intervención policial",
+      "fecha": "2025-07-03",
+      "fragmentos": [
+        {
+          "id": "huerta-lugar",
+          "texto": "Se llegó a las 18:45 horas. Un poste de alumbrado inoperativo en la cuadra. El cuerpo se ubicó a doce metros del paso peatonal."
+        },
+        {
+          "id": "huerta-conductora",
+          "texto": "La conductora permaneció en el lugar. Se dejó constancia de su versión."
+        }
+      ]
+    },
+    {
+      "id": "informe-solano",
+      "declarante": "solano",
+      "documento": "Informe pericial de accidente de tránsito",
+      "fecha": "2025-08-20",
+      "fragmentos": [
+        {
+          "id": "solano-velocidad",
+          "texto": "A partir de la huella de frenada se estima una velocidad de entre 46 y 58 km/h al inicio del frenado."
+        },
+        {
+          "id": "solano-visibilidad",
+          "texto": "Por la iluminación y los autos estacionados, el peatón fue visible a unos 25 metros. Calzada húmeda."
+        }
+      ]
+    },
+    {
+      "id": "declaracion-rosas",
+      "declarante": "rosas",
+      "documento": "Declaración ante la Fiscalía",
+      "fecha": "2025-07-10",
+      "fragmentos": [
+        {
+          "id": "rosas-celular",
+          "texto": "El celular de Elena iba en el soporte, con el mapa prendido. Ella no lo tocó."
+        },
+        {
+          "id": "rosas-atencion",
+          "texto": "Íbamos conversando. Vi al señor cuando ya estaba en la pista y Elena frenó."
+        }
+      ]
+    }
+  ],
+  "turnos": [
+    {
+      "id": "t01",
+      "declarante": "ramos",
+      "tipo_examen": "contrainterrogatorio",
+      "contexto": "La acusada aceptó declarar y acaba de decir que frenó apenas vio al peatón.",
+      "pregunta": "¿No es evidente que, si usted hubiera estado atenta, el señor Ñahui seguiría vivo?",
+      "es_objetable": true,
+      "causal_principal": "argumentativa",
+      "causales_alternativas": [
+        {
+          "causal": "conclusiva",
+          "motivo": "Se pide a la acusada que saque la conclusión que el fiscal debe defender en su alegato: que la falta de atención causó la muerte."
+        },
+        {
+          "causal": "especulativa_opinion",
+          "motivo": "Se le pide suponer qué habría pasado en una situación hipotética."
+        }
+      ],
+      "base": {
+        "tipo": "tecnica_litigacion",
+        "normas": [
+          {
+            "cita": "art. 376.2.c CPP",
+            "relacion": "apoyo",
+            "contenido": "Las preguntas al acusado deben ser directas, claras, pertinentes y útiles."
+          },
+          {
+            "cita": "art. 88.4 CPP",
+            "relacion": "apoyo",
+            "contenido": "Las preguntas al imputado deben ser claras y precisas. No se admiten las ambiguas, capciosas o sugestivas, ni se le puede coactar o hacer reconvenciones para obtener su confesión."
+          }
+        ],
+        "nota": "El Código no nombra la pregunta argumentativa. Se apoya en la exigencia de preguntas directas y útiles y en la prohibición de reconvenir al imputado para que confiese.",
+        "verificar": [
+          "[VERIFICAR] El art. 88.4 regula la declaración del imputado en general. Su uso como apoyo contra la pregunta argumentativa en juicio es una interpretación."
+        ]
+      },
+      "admite_pase_tactico": false,
+      "pase_tactico": null,
+      "conceptos_clave": [
+        {
+          "id": "argumento",
+          "etiqueta": "El fiscal plantea su argumento en vez de preguntar",
+          "obligatorio": true,
+          "causales": [
+            "argumentativa"
+          ],
+          "variantes": [
+            "argument",
+            "alegato",
+            "alega",
+            "discut",
+            "no pregunta",
+            "no pide informacion",
+            "reproch",
+            "recrimin"
+          ]
+        },
+        {
+          "id": "hechos",
+          "etiqueta": "No pide a la acusada un hecho",
+          "obligatorio": true,
+          "causales": [
+            "argumentativa"
+          ],
+          "variantes": [
+            "no pregunta por hechos",
+            "no pregunta por un hecho",
+            "no pide hechos",
+            "no pide un hecho",
+            "no busca informacion",
+            "no pide informacion",
+            "no busca hechos",
+            "en vez de preguntar",
+            "en lugar de preguntar"
+          ]
+        },
+        {
+          "id": "conclusion",
+          "etiqueta": "Es una conclusión sobre la responsabilidad",
+          "obligatorio": true,
+          "causales": [
+            "conclusiva"
+          ],
+          "variantes": [
+            "conclusion",
+            "concluir",
+            "responsabilidad",
+            "causa de la muerte"
+          ]
+        },
+        {
+          "id": "corresponde",
+          "etiqueta": "Esa conclusión corresponde al alegato o al juez",
+          "obligatorio": true,
+          "causales": [
+            "conclusiva"
+          ],
+          "variantes": [
+            "alegato",
+            "corresponde al juez",
+            "corresponde al juzgado",
+            "decide el juez",
+            "decidir al juez",
+            "tarea del juez"
+          ]
+        },
+        {
+          "id": "hipotesis",
+          "etiqueta": "Le pide suponer algo que no ocurrió",
+          "obligatorio": true,
+          "causales": [
+            "especulativa_opinion"
+          ],
+          "variantes": [
+            "supon",
+            "hipote",
+            "especul",
+            "adivin",
+            "imagin",
+            "que habria pasado"
+          ]
+        },
+        {
+          "id": "no-perito",
+          "etiqueta": "La acusada no es perito ni puede saberlo",
+          "obligatorio": true,
+          "causales": [
+            "especulativa_opinion"
+          ],
+          "variantes": [
+            "no es perito",
+            "no puede saber",
+            "no es experta",
+            "no puede conocer",
+            "no tiene conocimiento"
+          ]
+        }
+      ],
+      "opciones_fundamento": [
+        {
+          "id": "a",
+          "texto": "El fiscal está dando su alegato en vez de preguntar por un hecho.",
+          "calidad": "solido",
+          "causales": [
+            "argumentativa"
+          ]
+        },
+        {
+          "id": "b",
+          "texto": "Decidir si su conducta causó la muerte es una conclusión que corresponde al juez.",
+          "calidad": "solido",
+          "causales": [
+            "conclusiva"
+          ]
+        },
+        {
+          "id": "c",
+          "texto": "Le pide suponer qué habría pasado, y ella no es perito.",
+          "calidad": "solido",
+          "causales": [
+            "especulativa_opinion"
+          ]
+        },
+        {
+          "id": "d",
+          "texto": "La pregunta es muy dura para la acusada.",
+          "calidad": "debil"
+        },
+        {
+          "id": "e",
+          "texto": "La atención de la acusada al volante no guarda relación con el caso.",
+          "calidad": "invalido"
+        }
+      ],
+      "fundamento_modelo": "Objeción, pregunta argumentativa. El fiscal está haciendo su alegato en vez de preguntar por un hecho.",
+      "explicacion": "«¿No es evidente que...?» no busca información: invita a la acusada a aceptar la tesis de la Fiscalía. Cualquier respuesta la deja mal parada. El fiscal sí puede preguntar hechos, como hacia dónde miraba o a qué distancia lo vio. Se aceptan tres causales porque la frase tiene los tres defectos, pero cada una exige su propio fundamento.",
+      "decision_juez": {
+        "resultado": "ha_lugar",
+        "motivacion": "Ha lugar. Reserve esos argumentos para su alegato, señor fiscal, y pregunte por hechos."
+      },
+      "respuesta": "No lo sé... Pienso en eso todos los días.",
+      "referencias": [
+        "ramos-velocidad"
+      ]
+    },
+    {
+      "id": "t02",
+      "declarante": "ramos",
+      "tipo_examen": "contrainterrogatorio",
+      "contexto": "El fiscal pasa al momento previo al impacto. Todavía no se le ha preguntado por la velocidad.",
+      "pregunta": "¿A qué velocidad conducía usted cuando vio al peatón?",
+      "es_objetable": false,
+      "causal_principal": null,
+      "causales_alternativas": [],
+      "base": {
+        "tipo": "mixta",
+        "normas": [
+          {
+            "cita": "art. 376.2.b CPP",
+            "relacion": "apoyo",
+            "contenido": "El interrogatorio se orienta a aclarar las circunstancias del caso."
+          },
+          {
+            "cita": "art. 376.2.c CPP",
+            "relacion": "apoyo",
+            "contenido": "Las preguntas al acusado deben ser directas, claras, pertinentes y útiles."
+          }
+        ],
+        "nota": "Es una pregunta directa y clara sobre un hecho central. No sugiere la respuesta.",
+        "verificar": []
+      },
+      "admite_pase_tactico": false,
+      "pase_tactico": null,
+      "conceptos_clave": [
+        {
+          "id": "pertinente",
+          "etiqueta": "La velocidad es un hecho central del caso",
+          "obligatorio": true,
+          "variantes": [
+            "pertinente",
+            "central",
+            "relevante",
+            "controvertid",
+            "hecho del caso",
+            "relacion con el caso"
+          ]
+        },
+        {
+          "id": "clara",
+          "etiqueta": "Es directa y no sugiere la respuesta",
+          "obligatorio": true,
+          "variantes": [
+            "no sugiere",
+            "abierta",
+            "directa",
+            "clara",
+            "no contiene la respuesta",
+            "no induce"
+          ]
+        }
+      ],
+      "opciones_fundamento": [
+        {
+          "id": "a",
+          "texto": "La acusada no está obligada a declarar contra sí misma.",
+          "calidad": "invalido"
+        },
+        {
+          "id": "b",
+          "texto": "La velocidad solo puede establecerla un perito.",
+          "calidad": "invalido"
+        },
+        {
+          "id": "c",
+          "texto": "La pregunta da por cierto que la acusada iba a exceso de velocidad.",
+          "calidad": "invalido"
+        }
+      ],
+      "fundamento_modelo": "No corresponde objetar. La pregunta es directa, no sugiere la respuesta y la velocidad es un hecho central del caso.",
+      "explicacion": "Quien conduce puede decir a qué velocidad cree que iba; el perito aporta otra medición. El derecho a no autoincriminarse le permite no contestar, y su abogado debió conversarlo con ella antes, pero no convierte la pregunta en objetable. La acusada aceptó declarar.",
+      "decision_juez": {
+        "resultado": "no_ha_lugar",
+        "motivacion": "No ha lugar. La pregunta es directa y pertinente. La acusada puede contestar o guardar silencio."
+      },
+      "respuesta": "Iba a cuarenta y pico. No estaba mirando el velocímetro.",
+      "referencias": [
+        "ramos-velocidad"
+      ]
+    },
+    {
+      "id": "t03",
+      "declarante": "ticona",
+      "tipo_examen": "directo",
+      "contexto": "El fiscal le preguntó en qué luz estaba el semáforo. La testigo contestó: «La verdad, ya no me acuerdo».",
+      "pregunta": "Si lee la parte de su declaración sobre el semáforo, ¿eso la ayudaría a recordar?",
+      "es_objetable": false,
+      "causal_principal": null,
+      "causales_alternativas": [],
+      "base": {
+        "tipo": "legal_expresa",
+        "normas": [
+          {
+            "cita": "art. 378.6 CPP",
+            "relacion": "expresa",
+            "contenido": "Si el testigo dice que ya no recuerda un hecho, se puede leer la parte correspondiente de su declaración anterior para hacer memoria."
+          }
+        ],
+        "nota": "La testigo dijo que no recuerda. La ley permite leer esa parte de su declaración para hacer memoria.",
+        "verificar": [
+          "[VERIFICAR] El art. 378.6 no detalla quién lee ni si basta mostrar el documento. La forma concreta depende de la práctica de cada juzgado."
+        ]
+      },
+      "admite_pase_tactico": false,
+      "pase_tactico": null,
+      "conceptos_clave": [
+        {
+          "id": "no-recuerda",
+          "etiqueta": "La testigo dijo que no recuerda",
+          "obligatorio": true,
+          "variantes": [
+            "no recuerda",
+            "no recordar",
+            "no se acuerda",
+            "no recordaba",
+            "olvid",
+            "falta de memoria",
+            "refrescar",
+            "hacer memoria"
+          ]
+        },
+        {
+          "id": "permitido",
+          "etiqueta": "La ley permite usar la declaración previa para eso",
+          "obligatorio": true,
+          "variantes": [
+            "378",
+            "la ley permite",
+            "el codigo permite",
+            "esta permitido",
+            "permite leer",
+            "se puede leer"
+          ]
+        }
+      ],
+      "opciones_fundamento": [
+        {
+          "id": "a",
+          "texto": "En juicio solo vale lo que la testigo diga de memoria.",
+          "calidad": "invalido"
+        },
+        {
+          "id": "b",
+          "texto": "El fiscal le está indicando la respuesta con un documento.",
+          "calidad": "invalido"
+        },
+        {
+          "id": "c",
+          "texto": "La declaración previa no fue tomada delante del juez.",
+          "calidad": "invalido"
+        }
+      ],
+      "fundamento_modelo": "No corresponde objetar. La testigo dijo que no recuerda, y el art. 378.6 permite leer esa parte de su declaración previa para hacer memoria.",
+      "explicacion": "El fiscal siguió el orden correcto: primero preguntó, luego la testigo dijo no recordar y recién entonces ofreció la lectura. Sería objetable si leyera sin que ella hubiera olvidado algo. Además, el dato favorece a la defensa: la luz era ámbar intermitente y no roja.",
+      "decision_juez": {
+        "resultado": "no_ha_lugar",
+        "motivacion": "No ha lugar. La testigo manifestó que no recuerda. Proceda a la lectura de esa parte."
+      },
+      "respuesta": "Sí. Ya me acordé: estaba en ámbar, prendiendo y apagando.",
+      "referencias": [
+        "ticona-semaforo"
+      ]
+    },
+    {
+      "id": "t04",
+      "declarante": "ticona",
+      "tipo_examen": "directo",
+      "contexto": "La testigo contó que estaba en su puesto, oyó un frenazo y volteó. No ha dicho nada sobre velocidades.",
+      "pregunta": "¿A qué velocidad exacta venía el auto?",
+      "es_objetable": true,
+      "causal_principal": "falta_fundamento",
+      "causales_alternativas": [
+        {
+          "causal": "especulativa_opinion",
+          "motivo": "La testigo tendría que adivinar una cifra que no pudo medir."
+        }
+      ],
+      "base": {
+        "tipo": "tecnica_litigacion",
+        "normas": [
+          {
+            "cita": "art. 166.1 CPP",
+            "relacion": "apoyo",
+            "contenido": "La declaración del testigo versa sobre lo que percibió en relación con los hechos objeto de prueba."
+          },
+          {
+            "cita": "art. 378.9 CPP",
+            "relacion": "apoyo",
+            "contenido": "Los testigos y peritos expresan la razón de sus informaciones y el origen de su conocimiento."
+          }
+        ],
+        "nota": "La falta de fundamento es una causal de la técnica de litigación. La apoya la regla de que el testigo declara sobre lo que percibió y explica de dónde lo sabe.",
+        "verificar": [
+          "[VERIFICAR] Que un testigo común pueda estimar velocidades en general es discutido. Aquí el defecto es que se le pide una cifra exacta sin mostrar cómo podría conocerla."
+        ]
+      },
+      "admite_pase_tactico": true,
+      "pase_tactico": {
+        "conceptos_clave": [
+          {
+            "id": "no-sabra",
+            "etiqueta": "La testigo no podrá dar la cifra",
+            "obligatorio": true,
+            "variantes": [
+              "no sabra",
+              "no sabria",
+              "no podra",
+              "no sabe",
+              "no maneja",
+              "no puede precisar",
+              "no puede decir",
+              "admitira que no"
+            ]
+          },
+          {
+            "id": "beneficio",
+            "etiqueta": "Esa respuesta debilita su testimonio sobre la velocidad",
+            "obligatorio": true,
+            "variantes": [
+              "debilita",
+              "favorec",
+              "benefici",
+              "resta valor",
+              "resta peso",
+              "le quita",
+              "credibilidad",
+              "refuerza"
+            ]
+          }
+        ],
+        "opciones": [
+          {
+            "id": "a",
+            "texto": "Declaró que no sabría decir a cuánto. Admitirá que no puede precisarlo y eso debilita su testimonio.",
+            "calidad": "solido"
+          },
+          {
+            "id": "b",
+            "texto": "Prefiero escuchar qué contesta la testigo.",
+            "calidad": "debil"
+          },
+          {
+            "id": "c",
+            "texto": "La pregunta es válida porque la testigo estaba cerca del cruce.",
+            "calidad": "invalido"
+          }
+        ],
+        "justificacion_modelo": "La pregunta carece de fundamento, pero la dejo pasar: la testigo ya declaró que no sabría decir la velocidad, y esa respuesta debilita a la Fiscalía.",
+        "riesgo": "La testigo puede animarse a dar una cifra alta. Habría que confrontarla con su declaración previa en el contrainterrogatorio."
+      },
+      "conceptos_clave": [
+        {
+          "id": "sin-base",
+          "etiqueta": "No se mostró cómo podría conocer la velocidad",
+          "obligatorio": true,
+          "causales": [
+            "falta_fundamento"
+          ],
+          "variantes": [
+            "no se acredito",
+            "no se ha acreditad",
+            "no esta acreditad",
+            "sin acreditar",
+            "no se establecio",
+            "no se ha establecid",
+            "no se explico",
+            "sin base",
+            "no se sento",
+            "no se ha sentado",
+            "falta la base"
+          ]
+        },
+        {
+          "id": "conocimiento",
+          "etiqueta": "Precisar qué le falta: medir, conducir o ver el auto antes",
+          "obligatorio": true,
+          "variantes": [
+            "como podria saber",
+            "como puede saber",
+            "como lo sabe",
+            "como sabe",
+            "no maneja",
+            "no conduce",
+            "conocimiento",
+            "pudo medir",
+            "pudo ver",
+            "volteo",
+            "experiencia"
+          ]
+        },
+        {
+          "id": "adivina",
+          "etiqueta": "Tendría que adivinar o calcular al ojo",
+          "obligatorio": true,
+          "causales": [
+            "especulativa_opinion"
+          ],
+          "variantes": [
+            "adivin",
+            "especul",
+            "supon",
+            "conjetur",
+            "calcular al ojo",
+            "inventar"
+          ]
+        }
+      ],
+      "opciones_fundamento": [
+        {
+          "id": "a",
+          "texto": "No se ha establecido cómo podría saber la velocidad: oyó el frenazo y recién volteó.",
+          "calidad": "solido",
+          "causales": [
+            "falta_fundamento"
+          ]
+        },
+        {
+          "id": "b",
+          "texto": "Tendría que adivinar la cifra, porque no maneja ni pudo medir nada.",
+          "calidad": "solido",
+          "causales": [
+            "especulativa_opinion"
+          ]
+        },
+        {
+          "id": "c",
+          "texto": "La testigo no es una persona confiable.",
+          "calidad": "debil"
+        },
+        {
+          "id": "d",
+          "texto": "La velocidad del auto no interesa para el caso.",
+          "calidad": "invalido"
+        }
+      ],
+      "fundamento_modelo": "Objeción, falta de fundamento. No se ha establecido cómo podría saber la velocidad exacta: la testigo oyó el frenazo y recién volteó.",
+      "explicacion": "Antes de pedir el dato, el fiscal debe mostrar que la testigo pudo conocerlo: si vio venir el auto, desde dónde y cuánto tiempo. Ella puede decir que venía rápido, porque eso se percibe, pero no una cifra exacta. También es razonable dejarla pasar, porque ya declaró que no sabría decir a cuánto.",
+      "decision_juez": {
+        "resultado": "ha_lugar",
+        "motivacion": "Ha lugar. Establezca primero qué pudo ver la testigo, señor fiscal."
+      },
+      "respuesta": "Exacta, no le sabría decir. Yo no manejo. Venía rápido.",
+      "referencias": [
+        "ticona-velocidad"
+      ]
+    },
+    {
+      "id": "t05",
+      "declarante": "huerta",
+      "tipo_examen": "directo",
+      "contexto": "El suboficial explicó que llegó a las 18:45, cuando el atropello ya había ocurrido.",
+      "pregunta": "Según su experiencia, ¿quién tuvo la culpa del accidente?",
+      "es_objetable": true,
+      "causal_principal": "conclusiva",
+      "causales_alternativas": [
+        {
+          "causal": "especulativa_opinion",
+          "motivo": "Se le pide una opinión personal sobre hechos que no presenció."
+        }
+      ],
+      "base": {
+        "tipo": "mixta",
+        "normas": [
+          {
+            "cita": "art. 166.3 CPP",
+            "relacion": "expresa",
+            "contenido": "El testigo no puede expresar sus conceptos u opiniones personales sobre los hechos y responsabilidades, salvo que sea testigo técnico."
+          },
+          {
+            "cita": "art. 166.1 CPP",
+            "relacion": "apoyo",
+            "contenido": "La declaración del testigo versa sobre lo que percibió en relación con los hechos objeto de prueba."
+          }
+        ],
+        "nota": "El nombre «pregunta conclusiva» viene de la técnica de litigación. La prohibición de opinar sobre las responsabilidades sí consta en el art. 166.3.",
+        "verificar": [
+          "[VERIFICAR] Si se considera al policía un testigo técnico, el art. 166.3 le permitiría opinar sobre su materia. Que eso alcance a la atribución de culpa es muy discutible."
+        ]
+      },
+      "admite_pase_tactico": false,
+      "pase_tactico": null,
+      "conceptos_clave": [
+        {
+          "id": "culpa",
+          "etiqueta": "La culpa es una conclusión que corresponde al juez",
+          "obligatorio": true,
+          "causales": [
+            "conclusiva"
+          ],
+          "variantes": [
+            "corresponde al juez",
+            "corresponde al juzgado",
+            "corresponde al tribunal",
+            "decide el juez",
+            "decidir al juez",
+            "decidirla el juez",
+            "tarea del juez",
+            "le toca al juez"
+          ]
+        },
+        {
+          "id": "responsabilidad",
+          "etiqueta": "Se le pide pronunciarse sobre la responsabilidad",
+          "obligatorio": true,
+          "variantes": [
+            "culpa",
+            "responsab",
+            "conclusion"
+          ]
+        },
+        {
+          "id": "no-presencio",
+          "etiqueta": "El policía no presenció el accidente",
+          "obligatorio": true,
+          "causales": [
+            "especulativa_opinion"
+          ],
+          "variantes": [
+            "no presencio",
+            "no vio",
+            "no estuvo",
+            "llego despues",
+            "no percibio",
+            "no le consta"
+          ]
+        },
+        {
+          "id": "norma",
+          "etiqueta": "Citar el art. 166.3",
+          "obligatorio": false,
+          "variantes": [
+            "166"
+          ]
+        }
+      ],
+      "opciones_fundamento": [
+        {
+          "id": "a",
+          "texto": "Determinar la culpa corresponde al juez, no al testigo.",
+          "calidad": "solido",
+          "causales": [
+            "conclusiva"
+          ]
+        },
+        {
+          "id": "b",
+          "texto": "El policía llegó después y no presenció el accidente: solo daría su opinión sobre la culpa.",
+          "calidad": "solido",
+          "causales": [
+            "especulativa_opinion"
+          ]
+        },
+        {
+          "id": "c",
+          "texto": "El policía no tiene suficiente experiencia.",
+          "calidad": "debil"
+        },
+        {
+          "id": "d",
+          "texto": "El policía ya dejó todo escrito en el acta.",
+          "calidad": "invalido"
+        }
+      ],
+      "fundamento_modelo": "Objeción, pregunta conclusiva. Atribuir la culpa es una conclusión que corresponde al juez. El art. 166.3 no permite al testigo opinar sobre responsabilidades.",
+      "explicacion": "La experiencia del policía no cambia el problema: la culpa es una valoración jurídica. Él puede contar lo que encontró, como la distancia, las huellas y el alumbrado. Atacar su experiencia es un error, porque sugiere que con más años sí podría contestar.",
+      "decision_juez": {
+        "resultado": "ha_lugar",
+        "motivacion": "Ha lugar. La responsabilidad la determina el juzgado. Pregunte por lo que el testigo constató."
+      },
+      "respuesta": "La conductora, señor juez. En estos casos casi siempre es exceso de velocidad.",
+      "referencias": [
+        "huerta-lugar"
+      ]
+    },
+    {
+      "id": "t06",
+      "declarante": "huerta",
+      "tipo_examen": "directo",
+      "contexto": "El suboficial continúa su relato sobre la llegada al cruce, a las 18:45.",
+      "pregunta": "¿Qué condiciones de iluminación observó al llegar al lugar?",
+      "es_objetable": false,
+      "causal_principal": null,
+      "causales_alternativas": [],
+      "base": {
+        "tipo": "legal_expresa",
+        "normas": [
+          {
+            "cita": "art. 166.1 CPP",
+            "relacion": "expresa",
+            "contenido": "La declaración del testigo versa sobre lo que percibió en relación con los hechos objeto de prueba."
+          }
+        ],
+        "nota": "El testigo declara sobre lo que él mismo observó al llegar.",
+        "verificar": []
+      },
+      "admite_pase_tactico": false,
+      "pase_tactico": null,
+      "conceptos_clave": [
+        {
+          "id": "percepcion",
+          "etiqueta": "Pregunta por lo que el testigo observó",
+          "obligatorio": true,
+          "variantes": [
+            "percib",
+            "observ",
+            "vio",
+            "constat",
+            "le consta",
+            "presenci"
+          ]
+        },
+        {
+          "id": "forma",
+          "etiqueta": "No sugiere la respuesta",
+          "obligatorio": true,
+          "variantes": [
+            "abierta",
+            "no sugiere",
+            "no contiene la respuesta",
+            "no induce"
+          ]
+        }
+      ],
+      "opciones_fundamento": [
+        {
+          "id": "a",
+          "texto": "El testigo no estuvo en el momento del accidente y no puede hablar de la luz.",
+          "calidad": "invalido"
+        },
+        {
+          "id": "b",
+          "texto": "La iluminación es un asunto técnico que solo puede explicar un perito.",
+          "calidad": "invalido"
+        },
+        {
+          "id": "c",
+          "texto": "La pregunta sugiere que el lugar estaba mal iluminado.",
+          "calidad": "invalido"
+        }
+      ],
+      "fundamento_modelo": "No corresponde objetar. La pregunta es abierta, no sugiere la respuesta y se refiere a lo que el testigo observó.",
+      "explicacion": "Que llegara veinticinco minutos después influye en el valor del dato, no en la validez de la pregunta; eso se discute en el contrainterrogatorio. Basta la vista para decir si un poste estaba apagado. Y conviene revisar el acta antes de objetar: el poste inoperativo apoya a la defensa.",
+      "decision_juez": {
+        "resultado": "no_ha_lugar",
+        "motivacion": "No ha lugar. El testigo puede decir qué observó al llegar. Conteste."
+      },
+      "respuesta": "Había poca luz. Un poste de la cuadra no funcionaba.",
+      "referencias": [
+        "huerta-lugar"
+      ]
+    },
+    {
+      "id": "t07",
+      "declarante": "rosas",
+      "tipo_examen": "contrainterrogatorio",
+      "contexto": "La defensa terminó el examen directo del copiloto. Ahora pregunta el fiscal.",
+      "pregunta": "¿Es verdad que a usted le cancelaron la licencia de conducir hace seis años?",
+      "es_objetable": true,
+      "causal_principal": "impertinente",
+      "causales_alternativas": [],
+      "base": {
+        "tipo": "legal_expresa",
+        "normas": [
+          {
+            "cita": "art. 170.6 CPP",
+            "relacion": "expresa",
+            "contenido": "Las preguntas capciosas, impertinentes o sugestivas al testigo son inadmisibles, salvo las sugestivas en el contrainterrogatorio."
+          },
+          {
+            "cita": "art. 378.4 CPP",
+            "relacion": "expresa",
+            "contenido": "El juez evita que el declarante conteste preguntas capciosas, sugestivas o impertinentes, y procura que el interrogatorio se haga sin presiones indebidas ni ofensas a la dignidad."
+          }
+        ],
+        "nota": "En el contrainterrogatorio se puede sugerir, pero la prohibición de las preguntas impertinentes se mantiene.",
+        "verificar": []
+      },
+      "admite_pase_tactico": false,
+      "pase_tactico": null,
+      "conceptos_clave": [
+        {
+          "id": "sin-relacion",
+          "etiqueta": "La licencia del copiloto no guarda relación con los hechos",
+          "obligatorio": true,
+          "variantes": [
+            "no guarda relacion",
+            "no tiene relacion",
+            "sin relacion",
+            "no tiene que ver",
+            "nada que ver",
+            "ajena",
+            "ajeno",
+            "no se vincula",
+            "irrelevante"
+          ]
+        },
+        {
+          "id": "no-conducia",
+          "etiqueta": "El testigo no conducía",
+          "obligatorio": true,
+          "variantes": [
+            "no conducia",
+            "no manejaba",
+            "copiloto",
+            "pasajero",
+            "no era el conductor",
+            "quien conducia era"
+          ]
+        },
+        {
+          "id": "credibilidad",
+          "etiqueta": "Tampoco sirve para medir su credibilidad",
+          "obligatorio": false,
+          "variantes": [
+            "credibilidad",
+            "veracidad",
+            "creible"
+          ]
+        }
+      ],
+      "opciones_fundamento": [
+        {
+          "id": "a",
+          "texto": "El testigo era copiloto. Su licencia no guarda relación con el accidente.",
+          "calidad": "solido",
+          "causales": [
+            "impertinente"
+          ]
+        },
+        {
+          "id": "b",
+          "texto": "La pregunta busca dejar mal al testigo.",
+          "calidad": "debil"
+        },
+        {
+          "id": "c",
+          "texto": "La pregunta contiene la respuesta y por eso está prohibida.",
+          "calidad": "invalido"
+        }
+      ],
+      "fundamento_modelo": "Objeción, pregunta impertinente. El testigo era copiloto y no conducía. Su licencia no guarda relación con el accidente ni con su credibilidad.",
+      "explicacion": "La pregunta busca sembrar una mala impresión: que alguien sancionado como conductor avala a otra conductora. No aclara ningún hecho ni muestra que mienta. Objetar por sugestiva sería un error, porque es contrainterrogatorio. No conviene dejarla pasar: la insinuación queda flotando y no tendrás una respuesta útil a cambio.",
+      "decision_juez": {
+        "resultado": "ha_lugar",
+        "motivacion": "Ha lugar. El testigo no conducía. Vuelva a los hechos, señor fiscal."
+      },
+      "respuesta": "Sí, pero eso fue por otra cosa.",
+      "referencias": []
+    },
+    {
+      "id": "t08",
+      "declarante": "rosas",
+      "tipo_examen": "contrainterrogatorio",
+      "contexto": "El fiscal pasa al celular de la acusada. En el examen directo no se tocó ese tema.",
+      "pregunta": "Usted declaró ante la Fiscalía que Elena venía manipulando el celular mientras manejaba, ¿verdad?",
+      "es_objetable": true,
+      "causal_principal": "tergiversacion",
+      "causales_alternativas": [
+        {
+          "causal": "capciosa",
+          "motivo": "La pregunta parte de una premisa falsa e induce a error al testigo. Los arts. 170.6 y 378.4 prohíben expresamente las capciosas."
+        }
+      ],
+      "base": {
+        "tipo": "mixta",
+        "normas": [
+          {
+            "cita": "art. 170.6 CPP",
+            "relacion": "apoyo",
+            "contenido": "Las preguntas capciosas, impertinentes o sugestivas al testigo son inadmisibles, salvo las sugestivas en el contrainterrogatorio."
+          },
+          {
+            "cita": "art. 378.4 CPP",
+            "relacion": "apoyo",
+            "contenido": "El juez evita que el declarante conteste preguntas capciosas, sugestivas o impertinentes, y procura que el interrogatorio se haga sin presiones indebidas ni ofensas a la dignidad."
+          }
+        ],
+        "nota": "La tergiversación de la prueba es una causal de la técnica de litigación. Su apoyo legal es la prohibición de las preguntas capciosas.",
+        "verificar": []
+      },
+      "admite_pase_tactico": false,
+      "pase_tactico": null,
+      "conceptos_clave": [
+        {
+          "id": "dicho-real",
+          "etiqueta": "Precisar lo que declaró: el celular iba en el soporte y ella no lo tocó",
+          "obligatorio": true,
+          "variantes": [
+            "soporte",
+            "no lo toco",
+            "no toco",
+            "como mapa",
+            "con el mapa",
+            "mapa prendido"
+          ]
+        },
+        {
+          "id": "atribucion-falsa",
+          "etiqueta": "La pregunta le atribuye algo que no dijo",
+          "obligatorio": true,
+          "variantes": [
+            "tergivers",
+            "atribuy",
+            "distorsion",
+            "no dijo",
+            "nunca dijo",
+            "no declaro",
+            "nunca declaro",
+            "premisa falsa",
+            "induce a error",
+            "no corresponde",
+            "altera"
+          ]
+        }
+      ],
+      "opciones_fundamento": [
+        {
+          "id": "a",
+          "texto": "El testigo declaró que el celular iba en el soporte y que ella no lo tocó. Se le atribuye algo que no dijo.",
+          "calidad": "solido",
+          "causales": [
+            "tergiversacion",
+            "capciosa"
+          ]
+        },
+        {
+          "id": "b",
+          "texto": "El fiscal está cambiando las cosas a su favor.",
+          "calidad": "debil"
+        },
+        {
+          "id": "c",
+          "texto": "La pregunta sugiere la respuesta al testigo.",
+          "calidad": "invalido"
+        }
+      ],
+      "fundamento_modelo": "Objeción, tergiversa la declaración. El testigo dijo que el celular iba en el soporte y que ella no lo tocó. La pregunta le atribuye algo que no dijo.",
+      "explicacion": "El contrainterrogatorio permite sugerir, pero no inventar lo que consta en una declaración. El uso del celular es un punto central de la acusación, así que un «sí» distraído haría mucho daño. La objeción más eficaz cita el fragmento exacto. Alegar que es sugestiva no prosperaría.",
+      "decision_juez": {
+        "resultado": "ha_lugar",
+        "motivacion": "Ha lugar. La declaración dice que ella no tocó el celular. Reformule con fidelidad, señor fiscal."
+      },
+      "respuesta": "Bueno... el celular sí estaba prendido, eso dije.",
+      "referencias": [
+        "rosas-celular"
+      ]
+    },
+    {
+      "id": "t09",
+      "declarante": "solano",
+      "tipo_examen": "directo",
+      "contexto": "El perito explicó cómo midió la huella de frenada y a qué distancia el peatón fue visible: unos veinticinco metros.",
+      "pregunta": "Con esos datos, ¿qué habría ocurrido si el auto hubiera circulado a 40 km/h?",
+      "es_objetable": false,
+      "causal_principal": null,
+      "causales_alternativas": [],
+      "base": {
+        "tipo": "mixta",
+        "normas": [
+          {
+            "cita": "art. 181.1 CPP",
+            "relacion": "apoyo",
+            "contenido": "El examen del perito busca explicar mejor la comprobación que hizo, sus fundamentos y su conclusión."
+          },
+          {
+            "cita": "art. 378.5 CPP",
+            "relacion": "apoyo",
+            "contenido": "El perito expone su dictamen, explica las operaciones que realizó y es interrogado por las partes."
+          }
+        ],
+        "nota": "Es una hipótesis técnica construida con datos del propio informe. Al perito se le convoca para ese tipo de explicaciones.",
+        "verificar": [
+          "[VERIFICAR] El CPP no regula expresamente las preguntas hipotéticas a peritos. Su admisión se apoya en la finalidad del examen pericial y en la técnica de litigación."
+        ]
+      },
+      "admite_pase_tactico": false,
+      "pase_tactico": null,
+      "conceptos_clave": [
+        {
+          "id": "es-perito",
+          "etiqueta": "Es perito y puede opinar sobre su materia",
+          "obligatorio": true,
+          "variantes": [
+            "perito",
+            "pericia",
+            "experto"
+          ]
+        },
+        {
+          "id": "datos-del-caso",
+          "etiqueta": "La hipótesis parte de datos de su informe",
+          "obligatorio": true,
+          "variantes": [
+            "datos de su informe",
+            "datos del informe",
+            "datos del caso",
+            "su informe",
+            "datos que midio",
+            "datos acreditados",
+            "base tecnica",
+            "dentro de su especialidad",
+            "su especialidad"
+          ]
+        }
+      ],
+      "opciones_fundamento": [
+        {
+          "id": "a",
+          "texto": "La pregunta pide especular sobre algo que no ocurrió.",
+          "calidad": "invalido"
+        },
+        {
+          "id": "b",
+          "texto": "Solo el juez puede decidir si el accidente era evitable.",
+          "calidad": "invalido"
+        },
+        {
+          "id": "c",
+          "texto": "La pregunta exige una respuesta que no está escrita palabra por palabra.",
+          "calidad": "invalido"
+        }
+      ],
+      "fundamento_modelo": "No corresponde objetar. El declarante es perito y la hipótesis parte de los datos de su informe, dentro de su especialidad.",
+      "explicacion": "La misma pregunta sería objetable para un testigo común. Al perito sí se le pueden plantear hipótesis si se apoyan en datos del caso. Decir si el accidente era evitable es una explicación técnica; decir quién tiene la culpa, no. Además, la respuesta ayuda a la defensa.",
+      "decision_juez": {
+        "resultado": "no_ha_lugar",
+        "motivacion": "No ha lugar. Es una hipótesis técnica basada en su informe. Conteste, señor perito."
+      },
+      "respuesta": "A 40 km/h necesitaba unos veintinueve metros para detenerse. El impacto no se evitaba del todo, pero habría sido a menor velocidad.",
+      "referencias": [
+        "solano-visibilidad",
+        "solano-velocidad"
+      ]
+    },
+    {
+      "id": "t10",
+      "declarante": "solano",
+      "tipo_examen": "directo",
+      "contexto": "El fiscal cierra el examen de su perito. Hasta ahora no se ha mencionado ninguna cifra sobre la velocidad del auto.",
+      "pregunta": "Perito, su informe concluyó que el auto iba a 58 kilómetros por hora, ¿correcto?",
+      "es_objetable": true,
+      "causal_principal": "sugestiva",
+      "causales_alternativas": [
+        {
+          "causal": "tergiversacion",
+          "motivo": "El informe da un rango de 46 a 58 km/h. La pregunta presenta el máximo como si fuera la conclusión."
+        },
+        {
+          "causal": "capciosa",
+          "motivo": "La pregunta parte de un dato incompleto que induce a error."
+        }
+      ],
+      "base": {
+        "tipo": "legal_expresa",
+        "normas": [
+          {
+            "cita": "art. 378.4 CPP",
+            "relacion": "expresa",
+            "contenido": "El juez evita que el declarante conteste preguntas capciosas, sugestivas o impertinentes, y procura que el interrogatorio se haga sin presiones indebidas ni ofensas a la dignidad."
+          }
+        ],
+        "nota": "El perito fue ofrecido por la Fiscalía y es la Fiscalía quien pregunta. Es examen directo.",
+        "verificar": []
+      },
+      "admite_pase_tactico": false,
+      "pase_tactico": null,
+      "conceptos_clave": [
+        {
+          "id": "respuesta-sugerida",
+          "etiqueta": "La pregunta contiene la respuesta",
+          "obligatorio": true,
+          "causales": [
+            "sugestiva"
+          ],
+          "variantes": [
+            "contiene la respuesta",
+            "contiene su respuesta",
+            "sugiere la respuesta",
+            "respuesta sugerida",
+            "respuestas sugeridas",
+            "induce la respuesta",
+            "incluye la respuesta",
+            "le da la respuesta",
+            "pone la respuesta",
+            "lleva la respuesta",
+            "trae la respuesta",
+            "le dicta"
+          ]
+        },
+        {
+          "id": "examen-directo",
+          "etiqueta": "Es examen directo de un perito de la Fiscalía",
+          "obligatorio": true,
+          "causales": [
+            "sugestiva"
+          ],
+          "variantes": [
+            "examen directo",
+            "interrogatorio directo",
+            "perito de la fiscalia",
+            "su propio perito",
+            "ofrecido por la fiscalia"
+          ]
+        },
+        {
+          "id": "rango",
+          "etiqueta": "Precisar que el informe da un rango de 46 a 58 km/h",
+          "obligatorio": true,
+          "causales": [
+            "tergiversacion",
+            "capciosa"
+          ],
+          "variantes": [
+            "rango",
+            "46",
+            "entre 46"
+          ]
+        },
+        {
+          "id": "atribucion-falsa",
+          "etiqueta": "La pregunta altera la conclusión del informe",
+          "obligatorio": true,
+          "causales": [
+            "tergiversacion",
+            "capciosa"
+          ],
+          "variantes": [
+            "tergivers",
+            "atribuye",
+            "distorsion",
+            "no dice",
+            "no corresponde",
+            "premisa falsa",
+            "induce a error",
+            "altera",
+            "omite",
+            "incomplet",
+            "solo menciona",
+            "solo toma"
+          ]
+        }
+      ],
+      "opciones_fundamento": [
+        {
+          "id": "a",
+          "texto": "Es examen directo de un perito de la Fiscalía y la pregunta contiene la respuesta.",
+          "calidad": "solido",
+          "causales": [
+            "sugestiva"
+          ]
+        },
+        {
+          "id": "b",
+          "texto": "La pregunta altera el informe: da un rango de 46 a 58 km/h, no una cifra única.",
+          "calidad": "solido",
+          "causales": [
+            "tergiversacion",
+            "capciosa"
+          ]
+        },
+        {
+          "id": "c",
+          "texto": "La cifra perjudica mucho a la acusada.",
+          "calidad": "debil"
+        },
+        {
+          "id": "d",
+          "texto": "El perito no puede calcular la velocidad de un auto.",
+          "calidad": "invalido"
+        }
+      ],
+      "fundamento_modelo": "Objeción, pregunta sugestiva. Es examen directo de un perito de la Fiscalía y la pregunta contiene la respuesta sobre la velocidad.",
+      "explicacion": "El fiscal pone en boca del perito la cifra más alta y omite el resto del rango. Puedes atacar la forma, porque sugiere en examen directo, o el contenido, porque altera el informe. No conviene dejarla pasar: el perito puede confirmar el máximo y la cifra de 58 quedará instalada antes de que puedas contrainterrogar.",
+      "decision_juez": {
+        "resultado": "ha_lugar",
+        "motivacion": "Ha lugar. Pregunte al perito cuál fue su conclusión, sin anticiparla."
+      },
+      "respuesta": "Sí, 58 es el valor máximo que obtuve.",
+      "referencias": [
+        "solano-velocidad"
+      ]
+    }
+  ]
+}

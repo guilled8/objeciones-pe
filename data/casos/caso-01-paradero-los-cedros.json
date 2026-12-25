@@ -1,0 +1,1387 @@
+{
+  "version_esquema": "1.0",
+  "id": "caso-01-paradero-los-cedros",
+  "titulo": "El paradero de Los Cedros",
+  "ficticio": true,
+  "nivel": "basico",
+  "calificacion": "Robo agravado (arts. 188 y 189 del Código Penal)",
+  "rol_usuario": "defensa",
+  "hechos": [
+    "El 14 de marzo de 2025, hacia las 21:40, Rosa Campos Huamán, enfermera de 34 años, esperaba transporte en el paradero de la avenida Los Cedros, en el distrito ficticio de San Bartolo Alto. El poste de luz del paradero estaba malogrado.",
+    "Dos hombres se le acercaron. Uno le puso un cuchillo a la altura del estómago y le quitó la cartera y el celular. El otro vigilaba. Ambos huyeron a pie.",
+    "A las 22:05, en la cuadra 9 del jirón Las Retamas, a seis cuadras del paradero, la policía intervino a Julio Medina Ríos, repartidor de 24 años. En el registro personal no se le encontró arma ni especies. El celular de la agraviada apareció en un jardín, a unos cuatro metros de él.",
+    "La cartera y el cuchillo no fueron recuperados. El segundo hombre no fue identificado."
+  ],
+  "puntos_controvertidos": [
+    "Si Julio Medina es el hombre que amenazó a la agraviada con el cuchillo.",
+    "Si Medina estaba en la pollería donde trabaja cuando ocurrió el robo, a quince cuadras del paradero.",
+    "Si el fragmento de huella hallado en el celular permite vincularlo con Medina.",
+    "Si Medina llevaba un pedido cuando fue intervenido: él lo afirma y el acta policial no lo menciona."
+  ],
+  "teorias": {
+    "fiscalia": {
+      "relato": "Julio Medina asaltó a Rosa Campos con un cuchillo, junto con otro hombre no identificado. Huyó a pie, arrojó el celular al jardín al ver a la policía y fue detenido a su lado veinticinco minutos después.",
+      "proposiciones": [
+        "La agraviada vio el rostro del hombre del cuchillo con la luz de los autos.",
+        "Medina vestía una casaca oscura, como la que describió la agraviada.",
+        "El celular robado estaba a cuatro metros de Medina.",
+        "El fragmento de huella del celular es compatible con el pulgar derecho de Medina."
+      ],
+      "debilidades": [
+        "En el reconocimiento, la agraviada dijo no estar segura del rostro.",
+        "Medina no tenía arma ni especies.",
+        "La pericia no es concluyente."
+      ]
+    },
+    "defensa": {
+      "relato": "La policía detuvo a la persona equivocada. A la hora del robo, Julio Medina estaba en la pollería. Salió después a entregar un pedido y fue intervenido mientras esperaba al cliente.",
+      "proposiciones": [
+        "A las 21:30, Medina estaba en la cocina de la pollería.",
+        "La boleta del pedido que salió a repartir se cerró a las 21:48.",
+        "La agraviada tuvo poca luz y pocos segundos para ver al agresor.",
+        "Ninguna prueba demuestra que Medina haya tocado el celular."
+      ],
+      "debilidades": [
+        "La testigo de la coartada es compañera de trabajo del acusado.",
+        "El acta de intervención no menciona ningún pedido.",
+        "El cliente del pedido no fue ubicado."
+      ]
+    }
+  },
+  "declarantes": [
+    {
+      "id": "medina",
+      "nombre": "Julio César Medina Ríos",
+      "condicion": "acusado",
+      "ofrecido_por": null,
+      "descripcion": "Repartidor de la pollería El Buen Carbón, 24 años. Aceptó declarar en juicio."
+    },
+    {
+      "id": "campos",
+      "nombre": "Rosa Elvira Campos Huamán",
+      "condicion": "testigo",
+      "ofrecido_por": "fiscalia",
+      "descripcion": "Agraviada. Enfermera, 34 años."
+    },
+    {
+      "id": "quispe",
+      "nombre": "Walter Quispe Ticona",
+      "condicion": "testigo",
+      "ofrecido_por": "fiscalia",
+      "descripcion": "Suboficial de la Policía Nacional que intervino al acusado y redactó el acta."
+    },
+    {
+      "id": "paredes",
+      "nombre": "Marisol Paredes Luna",
+      "condicion": "testigo",
+      "ofrecido_por": "defensa",
+      "descripcion": "Cajera de la pollería El Buen Carbón."
+    },
+    {
+      "id": "salas",
+      "nombre": "Elías Salas Montoya",
+      "condicion": "perito",
+      "ofrecido_por": "fiscalia",
+      "descripcion": "Perito dactiloscópico que analizó el celular recuperado."
+    }
+  ],
+  "declaraciones_previas": [
+    {
+      "id": "declaracion-campos",
+      "declarante": "campos",
+      "documento": "Declaración ante la Fiscalía",
+      "fecha": "2025-03-15",
+      "fragmentos": [
+        {
+          "id": "campos-luz",
+          "texto": "Eran dos. El que me puso el cuchillo llevaba casaca oscura y gorra. La luz del poste estaba malograda, pero pasaban carros y con los faros le vi la cara unos segundos."
+        },
+        {
+          "id": "campos-huida",
+          "texto": "No vi hacia dónde corrió el del cuchillo. Yo me quedé agachada en el paradero hasta que una señora me ayudó."
+        }
+      ]
+    },
+    {
+      "id": "reconocimiento-campos",
+      "declarante": "campos",
+      "documento": "Acta de reconocimiento en rueda",
+      "fecha": "2025-03-16",
+      "fragmentos": [
+        {
+          "id": "campos-reconocimiento",
+          "texto": "El número tres se le parece bastante, por el porte. De la cara no estoy segura al cien por ciento."
+        }
+      ]
+    },
+    {
+      "id": "acta-quispe",
+      "declarante": "quispe",
+      "documento": "Acta de intervención policial",
+      "fecha": "2025-03-14",
+      "fragmentos": [
+        {
+          "id": "quispe-registro",
+          "texto": "Al practicársele el registro personal, no se le halló arma ni especies de propiedad de terceros."
+        },
+        {
+          "id": "quispe-celular",
+          "texto": "Se ubicó un teléfono celular en el jardín del inmueble contiguo, a cuatro metros aproximadamente del intervenido. No se observó a persona alguna arrojarlo."
+        }
+      ]
+    },
+    {
+      "id": "declaracion-medina",
+      "declarante": "medina",
+      "documento": "Declaración ante la Fiscalía, con presencia de su abogado",
+      "fecha": "2025-03-15",
+      "fragmentos": [
+        {
+          "id": "medina-casaca",
+          "texto": "Esa noche tenía puesta una casaca azul marino, la del trabajo."
+        },
+        {
+          "id": "medina-salida",
+          "texto": "Salí de la pollería con un pedido más o menos a las 21:50. Iba a pie porque mi moto estaba en el taller. Cuando me intervinieron estaba esperando que bajara el cliente."
+        },
+        {
+          "id": "medina-celular",
+          "texto": "Yo no he tocado ese celular. Recién lo vi cuando el policía lo levantó del jardín."
+        }
+      ]
+    },
+    {
+      "id": "declaracion-paredes",
+      "declarante": "paredes",
+      "documento": "Declaración ante la Fiscalía",
+      "fecha": "2025-03-21",
+      "fragmentos": [
+        {
+          "id": "paredes-hora",
+          "texto": "A las 21:30 lo vi en la cocina. A las 21:48 cerré la boleta del pedido que él salió a repartir. Entre una cosa y la otra yo estuve en la caja, de espaldas a la cocina."
+        },
+        {
+          "id": "paredes-relacion",
+          "texto": "Trabajo con Julio desde hace dos años. Nos llevamos bien."
+        }
+      ]
+    },
+    {
+      "id": "informe-salas",
+      "declarante": "salas",
+      "documento": "Informe pericial dactiloscópico",
+      "fecha": "2025-04-02",
+      "fragmentos": [
+        {
+          "id": "salas-conclusion",
+          "texto": "El fragmento papilar recuperado de la pantalla es parcial y su zona central es deficiente. Presenta siete puntos característicos coincidentes con el pulgar derecho de la muestra de J. C. M. R. Resultado: compatible, no concluyente para identificación."
+        }
+      ]
+    }
+  ],
+  "turnos": [
+    {
+      "id": "t01",
+      "declarante": "medina",
+      "tipo_examen": "contrainterrogatorio",
+      "contexto": "El acusado aceptó declarar y el fiscal empieza a preguntarle por la ropa que vestía la noche de los hechos.",
+      "pregunta": "Usted declaró ante la Fiscalía que esa noche llevaba una casaca negra, como la que describió la agraviada, ¿no es cierto?",
+      "es_objetable": true,
+      "causal_principal": "tergiversacion",
+      "causales_alternativas": [
+        {
+          "causal": "capciosa",
+          "motivo": "La pregunta parte de una premisa falsa e induce a error al acusado. El art. 376.2.d prohíbe expresamente las capciosas."
+        },
+        {
+          "causal": "sugestiva",
+          "motivo": "La pregunta contiene la respuesta y el art. 376.2.d prohíbe las que llevan respuestas sugeridas. Que esa prohibición alcance a la contraparte del acusado es discutido, así que es una vía menos segura."
+        }
+      ],
+      "base": {
+        "tipo": "mixta",
+        "normas": [
+          {
+            "cita": "art. 376.2.d CPP",
+            "relacion": "apoyo",
+            "contenido": "En el examen del acusado no se permiten preguntas capciosas, impertinentes ni con respuestas sugeridas."
+          }
+        ],
+        "nota": "La tergiversación de la prueba es una causal de la técnica de litigación. Su apoyo legal es la prohibición de las preguntas capciosas.",
+        "verificar": [
+          "[VERIFICAR] Uso de sugestivas al contraexaminar al acusado. A favor: el art. 170.6 las permite en el contrainterrogatorio y un Pleno Jurisdiccional Distrital de Arequipa de 2012 las admitió, según reseña LP Derecho; no es un criterio vinculante. En contra: los arts. 88.4 y 376.2.d las prohíben sin distinguir quién pregunta.",
+          "[VERIFICAR] El Código no llama contrainterrogatorio al examen que el fiscal hace al acusado. Aquí se usa ese nombre porque pregunta la parte adversa."
+        ]
+      },
+      "admite_pase_tactico": false,
+      "pase_tactico": null,
+      "conceptos_clave": [
+        {
+          "id": "dicho-real",
+          "etiqueta": "Precisar lo que dice la declaración: casaca azul marino",
+          "obligatorio": true,
+          "causales": [
+            "tergiversacion",
+            "capciosa"
+          ],
+          "variantes": [
+            "azul"
+          ]
+        },
+        {
+          "id": "atribucion-falsa",
+          "etiqueta": "Señalar que la pregunta le atribuye algo que no dijo",
+          "obligatorio": true,
+          "causales": [
+            "tergiversacion",
+            "capciosa"
+          ],
+          "variantes": [
+            "tergivers",
+            "atribuy",
+            "distorsion",
+            "no dijo",
+            "nunca dijo",
+            "no declaro",
+            "nunca declaro",
+            "no dice",
+            "premisa falsa",
+            "hecho falso",
+            "induc a error",
+            "induce a error",
+            "no corresponde",
+            "altera"
+          ]
+        },
+        {
+          "id": "respuesta-sugerida",
+          "etiqueta": "Señalar que la pregunta contiene la respuesta",
+          "obligatorio": true,
+          "causales": [
+            "sugestiva"
+          ],
+          "variantes": [
+            "contiene la respuesta",
+            "contiene su respuesta",
+            "sugiere la respuesta",
+            "respuesta sugerida",
+            "respuestas sugeridas",
+            "induce la respuesta",
+            "incluye la respuesta"
+          ]
+        },
+        {
+          "id": "regla-acusado",
+          "etiqueta": "Invocar la regla propia del acusado (art. 376.2.d)",
+          "obligatorio": true,
+          "causales": [
+            "sugestiva"
+          ],
+          "variantes": [
+            "376",
+            "examen del acusado",
+            "regla del acusado",
+            "tratandose del acusado"
+          ]
+        },
+        {
+          "id": "agraviada-oscura",
+          "etiqueta": "Agregar que la agraviada dijo casaca oscura, no negra",
+          "obligatorio": false,
+          "variantes": [
+            "oscura"
+          ]
+        }
+      ],
+      "opciones_fundamento": [
+        {
+          "id": "a",
+          "texto": "En su declaración fiscal, el acusado habló de una casaca azul marino. La pregunta le atribuye algo que no dijo.",
+          "calidad": "solido",
+          "causales": [
+            "tergiversacion",
+            "capciosa"
+          ]
+        },
+        {
+          "id": "b",
+          "texto": "La pregunta contiene la respuesta, y el art. 376.2.d no permite respuestas sugeridas al examinar al acusado.",
+          "calidad": "solido",
+          "causales": [
+            "sugestiva"
+          ]
+        },
+        {
+          "id": "c",
+          "texto": "La pregunta perjudica al acusado y distorsiona el debate.",
+          "calidad": "debil"
+        },
+        {
+          "id": "d",
+          "texto": "La ropa que llevaba el acusado no tiene relación con el caso.",
+          "calidad": "invalido"
+        }
+      ],
+      "fundamento_modelo": "Objeción, tergiversa la prueba. En su declaración fiscal, mi patrocinado dijo casaca azul marino, no negra. La pregunta le atribuye algo que no dijo.",
+      "explicacion": "La pregunta cambia dos declaraciones a la vez: el acusado dijo azul marino y la agraviada dijo oscura. Si la premisa pasa, el juez puede dar por establecida una coincidencia que no existe. No conviene dejarla pasar: aunque el acusado la corrija, parecerá que se retracta. El fundamento más seguro es la tergiversación, porque basta con leer la declaración previa. Alegar que es sugestiva obliga a entrar en un punto discutido.",
+      "decision_juez": {
+        "resultado": "ha_lugar",
+        "motivacion": "Ha lugar. La declaración previa dice azul marino. Señor fiscal, reformule respetando lo que consta en ella."
+      },
+      "respuesta": "Sí... bueno, era oscura, pero no sé si le dije negra.",
+      "referencias": [
+        "medina-casaca",
+        "campos-luz"
+      ]
+    },
+    {
+      "id": "t02",
+      "declarante": "medina",
+      "tipo_examen": "contrainterrogatorio",
+      "contexto": "El fiscal ya le preguntó dos veces a qué hora salió de la pollería. Las dos veces el acusado contestó: a las 21:50, más o menos.",
+      "pregunta": "Señor Medina, dígame otra vez: ¿a qué hora salió de la pollería?",
+      "es_objetable": true,
+      "causal_principal": "repetitiva",
+      "causales_alternativas": [],
+      "base": {
+        "tipo": "legal_expresa",
+        "normas": [
+          {
+            "cita": "art. 376.2.d CPP",
+            "relacion": "expresa",
+            "contenido": "No se admiten preguntas repetidas sobre lo que el acusado ya declaró, salvo que sea evidente la necesidad de una aclaración."
+          }
+        ],
+        "nota": "Para el acusado, la prohibición de repetir consta en el Código. La excepción es la respuesta que necesita aclararse, y aquí no hay nada que aclarar.",
+        "verificar": []
+      },
+      "admite_pase_tactico": true,
+      "pase_tactico": {
+        "conceptos_clave": [
+          {
+            "id": "consistencia",
+            "etiqueta": "La respuesta será la misma y muestra consistencia",
+            "obligatorio": true,
+            "variantes": [
+              "consisten",
+              "coheren",
+              "firme",
+              "misma respuesta",
+              "mismo",
+              "mantiene",
+              "mantendra",
+              "reafirm",
+              "refuerza",
+              "no se contradi"
+            ]
+          },
+          {
+            "id": "beneficio-coartada",
+            "etiqueta": "La hora favorece la teoría del caso de la defensa",
+            "obligatorio": true,
+            "variantes": [
+              "coartada",
+              "teoria del caso",
+              "21 50",
+              "hora de salida",
+              "boleta",
+              "favorece",
+              "nos beneficia"
+            ]
+          }
+        ],
+        "opciones": [
+          {
+            "id": "a",
+            "texto": "Ya contestó dos veces lo mismo. Una tercera respuesta igual muestra consistencia y refuerza la coartada.",
+            "calidad": "solido"
+          },
+          {
+            "id": "b",
+            "texto": "Prefiero no interrumpir para no incomodar al juez.",
+            "calidad": "debil"
+          },
+          {
+            "id": "c",
+            "texto": "La pregunta es válida, porque el fiscal puede repetirla las veces que quiera.",
+            "calidad": "invalido"
+          }
+        ],
+        "justificacion_modelo": "La pregunta es repetitiva, pero la dejo pasar: el acusado dará la misma respuesta, eso muestra consistencia y la hora refuerza la coartada.",
+        "riesgo": "Si el acusado se pone nervioso y cambia la hora, el fiscal obtiene la contradicción que buscaba."
+      },
+      "conceptos_clave": [
+        {
+          "id": "ya-respondida",
+          "etiqueta": "El acusado ya respondió esa pregunta",
+          "obligatorio": true,
+          "variantes": [
+            "ya respond",
+            "ya contest",
+            "ya declar",
+            "ya fue respondida",
+            "ya fue contestada",
+            "ya lo dijo",
+            "ya dijo",
+            "respondio dos veces",
+            "contesto dos veces",
+            "respondida dos veces"
+          ]
+        },
+        {
+          "id": "sin-aclaracion",
+          "etiqueta": "No hay nada que aclarar",
+          "obligatorio": true,
+          "variantes": [
+            "nada que aclarar",
+            "nada por aclarar",
+            "no hay que aclarar",
+            "no hace falta aclar",
+            "no requiere aclar",
+            "no necesita aclar",
+            "no es necesario aclar",
+            "sin necesidad de aclar",
+            "no hay necesidad de aclar",
+            "no exige aclar",
+            "ninguna aclaracion",
+            "misma respuesta",
+            "respuesta fue clara",
+            "respuesta es clara",
+            "respuesta clara",
+            "sin contradic",
+            "no hay contradic"
+          ]
+        },
+        {
+          "id": "norma",
+          "etiqueta": "Citar el art. 376.2.d",
+          "obligatorio": false,
+          "variantes": [
+            "376"
+          ]
+        }
+      ],
+      "opciones_fundamento": [
+        {
+          "id": "a",
+          "texto": "El acusado ya respondió dos veces lo mismo y no queda nada por aclarar.",
+          "calidad": "solido",
+          "causales": [
+            "repetitiva"
+          ]
+        },
+        {
+          "id": "b",
+          "texto": "El fiscal está insistiendo demasiado con el mismo tema.",
+          "calidad": "debil"
+        },
+        {
+          "id": "c",
+          "texto": "El acusado no está obligado a recordar la hora exacta.",
+          "calidad": "invalido"
+        }
+      ],
+      "fundamento_modelo": "Objeción, pregunta repetitiva. El acusado ya respondió dos veces que salió a las 21:50 y no hay nada que aclarar. El art. 376.2.d no admite repetirla.",
+      "explicacion": "Insistir en lo ya contestado busca cansar al declarante hasta que varíe su versión. La norma solo permite volver sobre un punto cuando hace falta una aclaración. Hay dos salidas correctas: objetar, o dejarla pasar a propósito si se confía en que el acusado repetirá la hora.",
+      "decision_juez": {
+        "resultado": "ha_lugar",
+        "motivacion": "Ha lugar. El acusado ya contestó y su respuesta fue clara. Pase a otra pregunta, señor fiscal."
+      },
+      "respuesta": "A las 21:50, más o menos, como ya le dije.",
+      "referencias": [
+        "medina-salida"
+      ]
+    },
+    {
+      "id": "t03",
+      "declarante": "campos",
+      "tipo_examen": "directo",
+      "contexto": "La agraviada ya dijo que salió de su turno en el hospital y caminó hasta el paradero de la avenida Los Cedros.",
+      "pregunta": "¿Qué ocurrió cuando usted llegó al paradero?",
+      "es_objetable": false,
+      "causal_principal": null,
+      "causales_alternativas": [],
+      "base": {
+        "tipo": "legal_expresa",
+        "normas": [
+          {
+            "cita": "art. 166.1 CPP",
+            "relacion": "expresa",
+            "contenido": "La declaración del testigo versa sobre lo que percibió en relación con los hechos objeto de prueba."
+          }
+        ],
+        "nota": "Es una pregunta abierta sobre hechos que la testigo vivió. No sugiere la respuesta.",
+        "verificar": []
+      },
+      "admite_pase_tactico": false,
+      "pase_tactico": null,
+      "conceptos_clave": [
+        {
+          "id": "abierta",
+          "etiqueta": "Es abierta y no sugiere la respuesta",
+          "obligatorio": true,
+          "variantes": [
+            "abierta",
+            "no sugiere",
+            "no contiene la respuesta",
+            "no induce"
+          ]
+        },
+        {
+          "id": "percepcion",
+          "etiqueta": "Pregunta por hechos que la testigo percibió",
+          "obligatorio": true,
+          "variantes": [
+            "percib",
+            "vivio",
+            "presenci",
+            "vio",
+            "le consta",
+            "le ocurrio",
+            "hechos propios"
+          ]
+        }
+      ],
+      "opciones_fundamento": [
+        {
+          "id": "a",
+          "texto": "La pregunta es demasiado general y no precisa qué quiere saber el fiscal.",
+          "calidad": "invalido"
+        },
+        {
+          "id": "b",
+          "texto": "La pregunta da por cierto que ocurrió algo en el paradero.",
+          "calidad": "invalido"
+        },
+        {
+          "id": "c",
+          "texto": "La pregunta busca que la testigo narre algo que perjudica al acusado.",
+          "calidad": "invalido"
+        }
+      ],
+      "fundamento_modelo": "No corresponde objetar. La pregunta es abierta, no sugiere la respuesta y se refiere a hechos que la testigo percibió directamente.",
+      "explicacion": "Es la forma normal de preguntar en el examen directo. Que la respuesta perjudique a la defensa no la vuelve objetable. Tampoco es ambigua, porque el lugar y el momento quedaron fijados con las respuestas anteriores.",
+      "decision_juez": {
+        "resultado": "no_ha_lugar",
+        "motivacion": "No ha lugar. La pregunta es abierta y pertinente. Responda, señora."
+      },
+      "respuesta": "Eran como las nueve y cuarenta. Se me acercaron dos hombres. Uno me puso un cuchillo a la altura del estómago y me quitó la cartera y el celular.",
+      "referencias": [
+        "campos-luz"
+      ]
+    },
+    {
+      "id": "t04",
+      "declarante": "campos",
+      "tipo_examen": "directo",
+      "contexto": "La agraviada contó que dos hombres le robaron. Todavía no ha descrito ni identificado a ninguno en la audiencia.",
+      "pregunta": "El hombre que le puso el cuchillo fue el acusado, Julio Medina, ¿verdad?",
+      "es_objetable": true,
+      "causal_principal": "sugestiva",
+      "causales_alternativas": [],
+      "base": {
+        "tipo": "legal_expresa",
+        "normas": [
+          {
+            "cita": "art. 170.6 CPP",
+            "relacion": "expresa",
+            "contenido": "Las preguntas sugestivas al testigo son inadmisibles, salvo en el contrainterrogatorio."
+          },
+          {
+            "cita": "art. 378.4 CPP",
+            "relacion": "expresa",
+            "contenido": "El juez evita que el declarante conteste preguntas capciosas, sugestivas o impertinentes. Las partes pueden objetarlas."
+          }
+        ],
+        "nota": "La testigo fue ofrecida por la Fiscalía y es la Fiscalía quien pregunta. Es examen directo, así que la excepción del contrainterrogatorio no se aplica.",
+        "verificar": []
+      },
+      "admite_pase_tactico": false,
+      "pase_tactico": null,
+      "conceptos_clave": [
+        {
+          "id": "respuesta-sugerida",
+          "etiqueta": "La pregunta contiene la respuesta",
+          "obligatorio": true,
+          "variantes": [
+            "contiene la respuesta",
+            "contiene su respuesta",
+            "sugiere la respuesta",
+            "respuesta sugerida",
+            "sugiere el nombre",
+            "sugiere la identidad",
+            "induce la respuesta",
+            "incluye la respuesta",
+            "da el nombre",
+            "le da la respuesta"
+          ]
+        },
+        {
+          "id": "examen-directo",
+          "etiqueta": "Se trata de un examen directo",
+          "obligatorio": true,
+          "variantes": [
+            "examen directo",
+            "interrogatorio directo",
+            "su propia testigo",
+            "testigo de la fiscalia",
+            "testigo ofrecida por",
+            "no es contra"
+          ]
+        },
+        {
+          "id": "identidad",
+          "etiqueta": "La identidad del autor es el punto controvertido",
+          "obligatorio": false,
+          "variantes": [
+            "identidad",
+            "identific",
+            "controvertid",
+            "autor"
+          ]
+        },
+        {
+          "id": "norma",
+          "etiqueta": "Citar el art. 170.6 o el art. 378.4",
+          "obligatorio": false,
+          "variantes": [
+            "170",
+            "378"
+          ]
+        }
+      ],
+      "opciones_fundamento": [
+        {
+          "id": "a",
+          "texto": "La testigo es de la Fiscalía y estamos en examen directo. La pregunta contiene la respuesta sobre la identidad del autor.",
+          "calidad": "solido",
+          "causales": [
+            "sugestiva"
+          ]
+        },
+        {
+          "id": "b",
+          "texto": "La pregunta es muy cerrada y solo permite responder sí o no.",
+          "calidad": "debil"
+        },
+        {
+          "id": "c",
+          "texto": "La testigo no estaba segura en el reconocimiento, así que no puede hablar de la identidad.",
+          "calidad": "invalido"
+        }
+      ],
+      "fundamento_modelo": "Objeción, pregunta sugestiva. Es examen directo de una testigo de la Fiscalía y la pregunta contiene la respuesta sobre la identidad del autor, que es el punto controvertido.",
+      "explicacion": "El fiscal pone el nombre en boca de la testigo justo en el punto que decide el caso. En el reconocimiento ella dijo no estar segura del rostro, de modo que un simple «sí» aquí parecería más firme que su recuerdo real. La duda del reconocimiento se usa después, en el contrainterrogatorio; no es una razón para objetar. Tampoco basta con decir que la pregunta es cerrada: una pregunta cerrada puede ser válida si no indica la respuesta.",
+      "decision_juez": {
+        "resultado": "ha_lugar",
+        "motivacion": "Ha lugar. Es examen directo y la pregunta sugiere la identidad del autor. Reformule, señor fiscal."
+      },
+      "respuesta": "Sí, fue él.",
+      "referencias": [
+        "campos-luz",
+        "campos-reconocimiento"
+      ]
+    },
+    {
+      "id": "t05",
+      "declarante": "quispe",
+      "tipo_examen": "directo",
+      "contexto": "El suboficial ya contó que intervino al acusado a las 22:05 y que encontró un celular en el jardín del inmueble contiguo.",
+      "pregunta": "¿Qué pensaba hacer el acusado con ese celular?",
+      "es_objetable": true,
+      "causal_principal": "especulativa_opinion",
+      "causales_alternativas": [
+        {
+          "causal": "falta_fundamento",
+          "motivo": "La pregunta da por cierto que el acusado tuvo el celular. No se acreditó: el acta dice que estaba en un jardín y que nadie vio arrojarlo."
+        }
+      ],
+      "base": {
+        "tipo": "mixta",
+        "normas": [
+          {
+            "cita": "art. 166.1 CPP",
+            "relacion": "apoyo",
+            "contenido": "La declaración del testigo versa sobre lo que percibió en relación con los hechos objeto de prueba."
+          },
+          {
+            "cita": "art. 166.3 CPP",
+            "relacion": "expresa",
+            "contenido": "El testigo no puede expresar sus conceptos u opiniones personales sobre los hechos y responsabilidades, salvo que sea testigo técnico."
+          },
+          {
+            "cita": "art. 378.9 CPP",
+            "relacion": "apoyo",
+            "contenido": "Los testigos y peritos expresan la razón de sus informaciones y el origen de su conocimiento."
+          }
+        ],
+        "nota": "La ley prohíbe la opinión del testigo común. El nombre «pregunta especulativa» y la falta de fundamento provienen de la técnica de litigación.",
+        "verificar": []
+      },
+      "admite_pase_tactico": false,
+      "pase_tactico": null,
+      "conceptos_clave": [
+        {
+          "id": "no-percibido",
+          "etiqueta": "El testigo no puede conocer la intención del acusado",
+          "obligatorio": true,
+          "causales": [
+            "especulativa_opinion"
+          ],
+          "variantes": [
+            "no percib",
+            "no puede saber",
+            "no puede conocer",
+            "no le consta",
+            "lo que pensaba",
+            "intencion",
+            "pensamiento",
+            "adivin"
+          ]
+        },
+        {
+          "id": "especula",
+          "etiqueta": "La pregunta le pide suponer u opinar",
+          "obligatorio": true,
+          "causales": [
+            "especulativa_opinion"
+          ],
+          "variantes": [
+            "especul",
+            "supon",
+            "opinion",
+            "opinar",
+            "opine",
+            "conjetur",
+            "adivin"
+          ]
+        },
+        {
+          "id": "posesion-no-acreditada",
+          "etiqueta": "No se acreditó que el acusado tuviera el celular",
+          "obligatorio": true,
+          "causales": [
+            "falta_fundamento"
+          ],
+          "variantes": [
+            "no se acredito",
+            "no esta acreditad",
+            "no se ha acreditad",
+            "da por cierto",
+            "da por hecho",
+            "asume",
+            "no se probo",
+            "no esta probado",
+            "no se ha probado"
+          ]
+        },
+        {
+          "id": "ubicacion-celular",
+          "etiqueta": "El celular estaba en el jardín, no en poder del acusado",
+          "obligatorio": true,
+          "causales": [
+            "falta_fundamento"
+          ],
+          "variantes": [
+            "jardin",
+            "registro personal",
+            "no lo tenia",
+            "no lo llevaba",
+            "no estaba en su poder",
+            "cuatro metros"
+          ]
+        },
+        {
+          "id": "norma",
+          "etiqueta": "Citar el art. 166",
+          "obligatorio": false,
+          "variantes": [
+            "166"
+          ]
+        }
+      ],
+      "opciones_fundamento": [
+        {
+          "id": "a",
+          "texto": "El testigo no puede saber qué pensaba el acusado. Se le pide suponer una intención, no contar lo que percibió.",
+          "calidad": "solido",
+          "causales": [
+            "especulativa_opinion"
+          ]
+        },
+        {
+          "id": "b",
+          "texto": "La pregunta da por cierto que el acusado tenía el celular, cuando el acta dice que estaba en un jardín.",
+          "calidad": "solido",
+          "causales": [
+            "falta_fundamento"
+          ]
+        },
+        {
+          "id": "c",
+          "texto": "El policía está predispuesto contra el acusado.",
+          "calidad": "debil"
+        },
+        {
+          "id": "d",
+          "texto": "El destino del celular no guarda relación con un caso de robo.",
+          "calidad": "invalido"
+        }
+      ],
+      "fundamento_modelo": "Objeción, pregunta especulativa. El testigo no puede saber qué pensaba el acusado: se le pide suponer una intención, no relatar lo que percibió.",
+      "explicacion": "Un testigo común declara sobre lo que percibió. Nadie percibe lo que otro piensa. Además, la pregunta esconde una premisa sin probar: que el acusado tuvo el celular. Por eso también se acepta la falta de fundamento, siempre que se explique cuál es el hecho que se está dando por cierto.",
+      "decision_juez": {
+        "resultado": "ha_lugar",
+        "motivacion": "Ha lugar. El testigo debe limitarse a lo que percibió. Continúe, señor fiscal."
+      },
+      "respuesta": "Venderlo, seguramente. Es lo que suelen hacer.",
+      "referencias": [
+        "quispe-celular",
+        "quispe-registro"
+      ]
+    },
+    {
+      "id": "t06",
+      "declarante": "quispe",
+      "tipo_examen": "directo",
+      "contexto": "El suboficial acaba de explicar que, tras intervenir al acusado, le practicó el registro personal y redactó el acta.",
+      "pregunta": "¿Qué resultado tuvo el registro personal que usted le practicó al acusado?",
+      "es_objetable": false,
+      "causal_principal": null,
+      "causales_alternativas": [],
+      "base": {
+        "tipo": "legal_expresa",
+        "normas": [
+          {
+            "cita": "art. 166.1 CPP",
+            "relacion": "expresa",
+            "contenido": "La declaración del testigo versa sobre lo que percibió en relación con los hechos objeto de prueba."
+          }
+        ],
+        "nota": "El testigo hizo el registro y declara sobre lo que él mismo constató.",
+        "verificar": []
+      },
+      "admite_pase_tactico": false,
+      "pase_tactico": null,
+      "conceptos_clave": [
+        {
+          "id": "percepcion",
+          "etiqueta": "El testigo hizo el registro y le consta el resultado",
+          "obligatorio": true,
+          "variantes": [
+            "percib",
+            "constat",
+            "le consta",
+            "el mismo practico",
+            "el mismo hizo",
+            "realizo el registro",
+            "practico el registro",
+            "hizo el registro",
+            "participo"
+          ]
+        },
+        {
+          "id": "no-sugiere",
+          "etiqueta": "La pregunta no sugiere la respuesta",
+          "obligatorio": true,
+          "variantes": [
+            "abierta",
+            "no sugiere",
+            "no contiene la respuesta",
+            "no induce"
+          ]
+        },
+        {
+          "id": "favorable",
+          "etiqueta": "La respuesta favorece a la defensa",
+          "obligatorio": false,
+          "variantes": [
+            "favorec",
+            "benefici",
+            "ayuda a la defensa",
+            "conviene"
+          ]
+        }
+      ],
+      "opciones_fundamento": [
+        {
+          "id": "a",
+          "texto": "El acta ya está en la carpeta fiscal y el testigo no puede hablar de su contenido.",
+          "calidad": "invalido"
+        },
+        {
+          "id": "b",
+          "texto": "La pregunta sugiere que el registro encontró algo ilícito.",
+          "calidad": "invalido"
+        },
+        {
+          "id": "c",
+          "texto": "La pregunta exige al policía una conclusión sobre el resultado de la intervención.",
+          "calidad": "invalido"
+        }
+      ],
+      "fundamento_modelo": "No corresponde objetar. El testigo practicó el registro, le consta el resultado y la pregunta no sugiere la respuesta. Además, la respuesta favorece a la defensa.",
+      "explicacion": "«Resultado» no pide una conclusión: pide contar qué se encontró. Conviene revisar el acta antes de objetar por reflejo, porque dice que no se halló arma ni especies. Una objeción aquí, además de infundada, retrasaría un dato útil para la defensa.",
+      "decision_juez": {
+        "resultado": "no_ha_lugar",
+        "motivacion": "No ha lugar. El testigo practicó el registro y puede informar qué encontró. Responda."
+      },
+      "respuesta": "No le encontré arma ni especies de otras personas.",
+      "referencias": [
+        "quispe-registro"
+      ]
+    },
+    {
+      "id": "t07",
+      "declarante": "paredes",
+      "tipo_examen": "contrainterrogatorio",
+      "contexto": "La defensa terminó el examen directo de Marisol Paredes. Ahora pregunta el fiscal.",
+      "pregunta": "Usted trabaja con el acusado desde hace dos años y se lleva bien con él, ¿correcto?",
+      "es_objetable": false,
+      "causal_principal": null,
+      "causales_alternativas": [],
+      "base": {
+        "tipo": "legal_expresa",
+        "normas": [
+          {
+            "cita": "art. 170.6 CPP",
+            "relacion": "expresa",
+            "contenido": "Las preguntas sugestivas al testigo son inadmisibles, salvo en el contrainterrogatorio."
+          },
+          {
+            "cita": "art. 170.5 CPP",
+            "relacion": "expresa",
+            "contenido": "Al testigo se le interroga también sobre toda circunstancia útil para valorar su testimonio."
+          }
+        ],
+        "nota": "La testigo fue ofrecida por la defensa y pregunta el fiscal: es contrainterrogatorio y la sugestiva está permitida.",
+        "verificar": [
+          "[VERIFICAR] El art. 378.4 menciona las sugestivas sin distinguir el tipo de examen. La lectura aquí adoptada da preferencia a la excepción expresa del art. 170.6."
+        ]
+      },
+      "admite_pase_tactico": false,
+      "pase_tactico": null,
+      "conceptos_clave": [
+        {
+          "id": "contrainterrogatorio",
+          "etiqueta": "Es contrainterrogatorio, donde la sugestiva está permitida",
+          "obligatorio": true,
+          "variantes": [
+            "contrainterrogatorio",
+            "contraexamen",
+            "contra examen",
+            "contra interrogatorio"
+          ]
+        },
+        {
+          "id": "credibilidad",
+          "etiqueta": "La relación con el acusado es pertinente para valorar su credibilidad",
+          "obligatorio": true,
+          "variantes": [
+            "credibilidad",
+            "creible",
+            "imparcial",
+            "parcialidad",
+            "interes",
+            "sesgo",
+            "pertinente"
+          ]
+        }
+      ],
+      "opciones_fundamento": [
+        {
+          "id": "a",
+          "texto": "La pregunta contiene la respuesta y está prohibida.",
+          "calidad": "invalido"
+        },
+        {
+          "id": "b",
+          "texto": "La relación laboral de la testigo no tiene nada que ver con el robo.",
+          "calidad": "invalido"
+        },
+        {
+          "id": "c",
+          "texto": "La pregunta insinúa que la testigo miente y ofende su dignidad.",
+          "calidad": "invalido"
+        }
+      ],
+      "fundamento_modelo": "No corresponde objetar. Es contrainterrogatorio, donde la pregunta sugestiva está permitida, y la relación con el acusado es pertinente para valorar la credibilidad de la testigo.",
+      "explicacion": "La misma forma que se prohíbe en el examen directo es la herramienta normal del contrainterrogatorio. El vínculo de la testigo con el acusado sirve para medir su credibilidad, y el art. 170.5 permite preguntar por todo lo que ayude a valorar el testimonio. Tampoco conviene objetarla por compuesta: trabajar juntos y llevarse bien describen una sola relación, ella ya lo declaró así y un sí o un no se entiende sin dificultad.",
+      "decision_juez": {
+        "resultado": "no_ha_lugar",
+        "motivacion": "No ha lugar. Es contrainterrogatorio y la pregunta se refiere a la credibilidad de la testigo. Conteste."
+      },
+      "respuesta": "Sí, somos compañeros y nos llevamos bien.",
+      "referencias": [
+        "paredes-relacion"
+      ]
+    },
+    {
+      "id": "t08",
+      "declarante": "paredes",
+      "tipo_examen": "contrainterrogatorio",
+      "contexto": "La testigo ya confirmó que es compañera de trabajo del acusado. El fiscal pasa a la hora de salida.",
+      "pregunta": "Usted cerró la boleta a las 21:48, estuvo de espaldas a la cocina desde las 21:30 y no sabe si el acusado salió antes, ¿sí o no?",
+      "es_objetable": true,
+      "causal_principal": "compuesta",
+      "causales_alternativas": [],
+      "base": {
+        "tipo": "tecnica_litigacion",
+        "normas": [
+          {
+            "cita": "art. 376.2.c CPP",
+            "relacion": "apoyo",
+            "contenido": "Las preguntas al acusado deben ser directas, claras, pertinentes y útiles."
+          },
+          {
+            "cita": "art. 378.2 CPP",
+            "relacion": "por_remision",
+            "contenido": "El examen de los testigos sigue, en lo pertinente, las reglas del interrogatorio del acusado."
+          }
+        ],
+        "nota": "El Código no nombra la pregunta compuesta. La causal proviene de la técnica de litigación y se apoya en la exigencia de claridad.",
+        "verificar": [
+          "[VERIFICAR] Que la exigencia de preguntas directas y claras alcance al contrainterrogatorio de testigos depende de cómo se lea la remisión del art. 378.2."
+        ]
+      },
+      "admite_pase_tactico": false,
+      "pase_tactico": null,
+      "conceptos_clave": [
+        {
+          "id": "varios-hechos",
+          "etiqueta": "La pregunta reúne varios hechos",
+          "obligatorio": true,
+          "variantes": [
+            "varios hechos",
+            "tres hechos",
+            "mas de un hecho",
+            "varias preguntas",
+            "tres preguntas",
+            "mas de una pregunta",
+            "varias afirmaciones",
+            "tres afirmaciones",
+            "hechos distintos",
+            "hechos diferentes"
+          ]
+        },
+        {
+          "id": "una-respuesta",
+          "etiqueta": "Una sola respuesta no deja claro qué se acepta",
+          "obligatorio": true,
+          "variantes": [
+            "una sola respuesta",
+            "un solo si",
+            "un si o un no",
+            "un si o no",
+            "no se sabra",
+            "no se sabe",
+            "no queda claro",
+            "no permite saber",
+            "a que responde",
+            "respuesta confusa"
+          ]
+        },
+        {
+          "id": "remedio",
+          "etiqueta": "Pedir que se formulen por separado",
+          "obligatorio": false,
+          "variantes": [
+            "separad",
+            "una por una",
+            "divid",
+            "desdobl"
+          ]
+        }
+      ],
+      "opciones_fundamento": [
+        {
+          "id": "a",
+          "texto": "La pregunta reúne tres hechos distintos y con una sola respuesta no se sabrá cuál acepta la testigo.",
+          "calidad": "solido",
+          "causales": [
+            "compuesta"
+          ]
+        },
+        {
+          "id": "b",
+          "texto": "La pregunta es muy larga y difícil de seguir.",
+          "calidad": "debil"
+        },
+        {
+          "id": "c",
+          "texto": "La pregunta sugiere la respuesta a la testigo.",
+          "calidad": "invalido"
+        }
+      ],
+      "fundamento_modelo": "Objeción, pregunta compuesta. Reúne tres hechos distintos y con una sola respuesta no se sabrá cuál acepta la testigo. Pido que se formulen por separado.",
+      "explicacion": "En el contrainterrogatorio se puede sugerir, pero de un hecho por vez. La testigo puede aceptar la hora de la boleta y negar lo demás; un «sí» quedaría como aceptación de todo, incluso de que el acusado pudo salir antes. Objetar que es sugestiva sería un error, porque esa forma está permitida aquí.",
+      "decision_juez": {
+        "resultado": "ha_lugar",
+        "motivacion": "Ha lugar. Son varios hechos. Señor fiscal, formule las preguntas por separado."
+      },
+      "respuesta": "Sí... o sea, la boleta sí la cerré yo a esa hora.",
+      "referencias": [
+        "paredes-hora"
+      ]
+    },
+    {
+      "id": "t09",
+      "declarante": "salas",
+      "tipo_examen": "directo",
+      "contexto": "El perito ya expuso su especialidad, el método que usó y el informe que elaboró.",
+      "pregunta": "¿Qué opinión técnica tiene usted sobre el fragmento de huella hallado en la pantalla?",
+      "es_objetable": false,
+      "causal_principal": null,
+      "causales_alternativas": [],
+      "base": {
+        "tipo": "mixta",
+        "normas": [
+          {
+            "cita": "art. 181.1 CPP",
+            "relacion": "apoyo",
+            "contenido": "El examen del perito busca explicar mejor la comprobación que hizo, sus fundamentos y su conclusión."
+          },
+          {
+            "cita": "art. 378.5 CPP",
+            "relacion": "apoyo",
+            "contenido": "El perito expone su dictamen, explica las operaciones que realizó y es interrogado por las partes."
+          }
+        ],
+        "nota": "El límite del art. 166.3 a las opiniones se dirige al testigo. Al perito se le convoca justamente por su conocimiento especializado.",
+        "verificar": []
+      },
+      "admite_pase_tactico": false,
+      "pase_tactico": null,
+      "conceptos_clave": [
+        {
+          "id": "es-perito",
+          "etiqueta": "Es perito y puede opinar",
+          "obligatorio": true,
+          "variantes": [
+            "perito",
+            "pericia",
+            "experto"
+          ]
+        },
+        {
+          "id": "dentro-especialidad",
+          "etiqueta": "La opinión está dentro de su especialidad y de su informe",
+          "obligatorio": true,
+          "variantes": [
+            "especialidad",
+            "especializad",
+            "objeto de la pericia",
+            "materia de su informe",
+            "dentro de su informe",
+            "su area",
+            "conocimiento tecnico"
+          ]
+        }
+      ],
+      "opciones_fundamento": [
+        {
+          "id": "a",
+          "texto": "La pregunta pide una opinión, y los declarantes solo pueden hablar de hechos.",
+          "calidad": "invalido"
+        },
+        {
+          "id": "b",
+          "texto": "El informe pericial ya está por escrito y el perito no debe explicarlo.",
+          "calidad": "invalido"
+        },
+        {
+          "id": "c",
+          "texto": "El resultado no es concluyente, así que no se puede preguntar por él.",
+          "calidad": "invalido"
+        }
+      ],
+      "fundamento_modelo": "No corresponde objetar. El declarante es perito y la opinión que se le pide está dentro de su especialidad y del objeto de su informe.",
+      "explicacion": "La prohibición de opinar rige para el testigo común, no para el perito que habla de su materia. Que el resultado no sea concluyente influye en su valor, no en si se puede preguntar. Ese límite se explota en el contrainterrogatorio y en el alegato.",
+      "decision_juez": {
+        "resultado": "no_ha_lugar",
+        "motivacion": "No ha lugar. El perito puede dar su opinión técnica sobre lo que examinó. Responda."
+      },
+      "respuesta": "Es un fragmento parcial. Encontré siete puntos coincidentes con el pulgar derecho de la muestra. El resultado es compatible, pero no concluyente.",
+      "referencias": [
+        "salas-conclusion"
+      ]
+    },
+    {
+      "id": "t10",
+      "declarante": "salas",
+      "tipo_examen": "directo",
+      "contexto": "El perito acaba de decir que el resultado es compatible, pero no concluyente.",
+      "pregunta": "Entonces, según su pericia, ¿el acusado es el autor del robo?",
+      "es_objetable": true,
+      "causal_principal": "conclusiva",
+      "causales_alternativas": [
+        {
+          "causal": "especulativa_opinion",
+          "motivo": "Se pide al perito una opinión ajena a su especialidad: la dactiloscopia no determina quién cometió un delito."
+        }
+      ],
+      "base": {
+        "tipo": "mixta",
+        "normas": [
+          {
+            "cita": "art. 178.2 CPP",
+            "relacion": "apoyo",
+            "contenido": "El informe pericial no puede contener juicios sobre la responsabilidad penal del imputado."
+          }
+        ],
+        "nota": "La objeción por conclusiva proviene de la técnica de litigación. El art. 178.2 la refuerza, aunque se refiere al informe escrito.",
+        "verificar": [
+          "[VERIFICAR] Extender el art. 178.2 a las respuestas orales del perito es una interpretación, no un mandato literal."
+        ]
+      },
+      "admite_pase_tactico": true,
+      "pase_tactico": {
+        "conceptos_clave": [
+          {
+            "id": "respuesta-previsible",
+            "etiqueta": "El informe obliga al perito a no afirmarlo",
+            "obligatorio": true,
+            "variantes": [
+              "no concluyente",
+              "no es concluyente",
+              "no podra afirmar",
+              "no puede afirmar",
+              "su informe no",
+              "tendra que negar",
+              "debera negar",
+              "dira que no"
+            ]
+          },
+          {
+            "id": "beneficio",
+            "etiqueta": "La respuesta debilita a la Fiscalía",
+            "obligatorio": true,
+            "variantes": [
+              "debilita",
+              "favorec",
+              "benefici",
+              "perjudica a la fiscalia",
+              "refuerza",
+              "duda",
+              "en contra de la fiscalia"
+            ]
+          }
+        ],
+        "opciones": [
+          {
+            "id": "a",
+            "texto": "El informe no es concluyente. El perito tendrá que admitir que no puede afirmarlo, y eso debilita a la Fiscalía.",
+            "calidad": "solido"
+          },
+          {
+            "id": "b",
+            "texto": "Más tarde podré contrainterrogar al perito.",
+            "calidad": "debil"
+          },
+          {
+            "id": "c",
+            "texto": "El perito es un experto y puede decir quién cometió el robo.",
+            "calidad": "invalido"
+          }
+        ],
+        "justificacion_modelo": "La pregunta es conclusiva, pero la dejo pasar: el informe no es concluyente, el perito no podrá afirmar la autoría y su negativa debilita a la Fiscalía.",
+        "riesgo": "El perito podría excederse y afirmar que la huella es del acusado. Habría que corregirlo con su informe en el contrainterrogatorio."
+      },
+      "conceptos_clave": [
+        {
+          "id": "corresponde-juez",
+          "etiqueta": "La autoría es una conclusión que corresponde al juez",
+          "obligatorio": true,
+          "causales": [
+            "conclusiva"
+          ],
+          "variantes": [
+            "corresponde al juez",
+            "corresponde al juzgado",
+            "corresponde al tribunal",
+            "le toca al juez",
+            "decide el juez",
+            "decidir al juez",
+            "tarea del juez",
+            "juicio de responsabilidad",
+            "responsabilidad penal"
+          ]
+        },
+        {
+          "id": "excede-pericia",
+          "etiqueta": "Excede el objeto de la pericia, que es comparar huellas",
+          "obligatorio": true,
+          "causales": [
+            "especulativa_opinion"
+          ],
+          "variantes": [
+            "excede",
+            "ajena a su",
+            "ajeno a su",
+            "fuera de su especialidad",
+            "fuera de su",
+            "no es materia de",
+            "no es objeto de"
+          ]
+        },
+        {
+          "id": "objeto-pericia",
+          "etiqueta": "Precisar que el perito solo comparó huellas",
+          "obligatorio": true,
+          "variantes": [
+            "huella",
+            "dactilosc",
+            "fragmento",
+            "papilar"
+          ]
+        },
+        {
+          "id": "norma",
+          "etiqueta": "Apoyarse en el art. 178.2",
+          "obligatorio": false,
+          "variantes": [
+            "178"
+          ]
+        }
+      ],
+      "opciones_fundamento": [
+        {
+          "id": "a",
+          "texto": "El perito comparó huellas. Decidir quién es el autor es una conclusión que corresponde al juez.",
+          "calidad": "solido",
+          "causales": [
+            "conclusiva"
+          ]
+        },
+        {
+          "id": "b",
+          "texto": "La pregunta excede la especialidad del perito, que se limita a comparar huellas.",
+          "calidad": "solido",
+          "causales": [
+            "especulativa_opinion"
+          ]
+        },
+        {
+          "id": "c",
+          "texto": "El informe del perito no favorece a la Fiscalía.",
+          "calidad": "debil"
+        },
+        {
+          "id": "d",
+          "texto": "Los peritos no pueden emitir opiniones en juicio.",
+          "calidad": "invalido"
+        }
+      ],
+      "fundamento_modelo": "Objeción, pregunta conclusiva. El perito comparó huellas; decidir quién es el autor del robo es una conclusión que corresponde al juez.",
+      "explicacion": "Un perito puede opinar, pero solo sobre su materia. Una huella, incluso concluyente, indicaría contacto con el celular, no la autoría del robo. También es válido dejar pasar la pregunta: el informe no es concluyente y lo previsible es que el perito lo reconozca ante el juez.",
+      "decision_juez": {
+        "resultado": "ha_lugar",
+        "motivacion": "Ha lugar. Determinar la autoría corresponde al juzgado. Limítese al objeto de la pericia, señor fiscal."
+      },
+      "respuesta": "Eso no puedo afirmarlo. Mi conclusión es que el fragmento es compatible, no que él haya cometido el robo.",
+      "referencias": [
+        "salas-conclusion"
+      ]
+    }
+  ]
+}

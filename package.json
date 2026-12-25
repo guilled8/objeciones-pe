@@ -1,0 +1,13 @@
+{
+  "name": "objeciones-pe",
+  "version": "1.0.0",
+  "description": "Entrenador de objeciones para el juicio oral penal peruano",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=20.6" },
+  "scripts": {
+    "start": "node servidor/local.mjs",
+    "evaluador": "node --env-file=.env servidor/evaluador-llm.mjs",
+    "test": "node --test"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "version_esquema": "1.0",
+  "casos": [
+    {
+      "id": "caso-01-paradero-los-cedros",
+      "titulo": "El paradero de Los Cedros",
+      "resumen": "Robo agravado. Una agraviada con dudas, un celular en un jardín y una coartada en la pollería.",
+      "nivel": "basico",
+      "rol_usuario": "defensa",
+      "turnos": 10
+    },
+    {
+      "id": "caso-02-vales-de-combustible",
+      "titulo": "Los vales de combustible",
+      "resumen": "Peculado. Treinta y seis vales municipales, placas ajenas a la flota y un talonario con dos llaves.",
+      "nivel": "intermedio",
+      "rol_usuario": "fiscalia",
+      "turnos": 10
+    },
+    {
+      "id": "caso-03-cruce-los-molles",
+      "titulo": "El cruce de Los Molles",
+      "resumen": "Homicidio culposo. Un atropello con llovizna, un rango de velocidad y un celular en el soporte.",
+      "nivel": "avanzado",
+      "rol_usuario": "defensa",
+      "turnos": 10
+    }
+  ]
+}

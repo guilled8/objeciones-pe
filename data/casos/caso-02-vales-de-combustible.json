@@ -1,0 +1,1354 @@
+{
+  "version_esquema": "1.0",
+  "id": "caso-02-vales-de-combustible",
+  "titulo": "Los vales de combustible",
+  "ficticio": true,
+  "nivel": "intermedio",
+  "calificacion": "Peculado doloso (art. 387 del Código Penal)",
+  "rol_usuario": "fiscalia",
+  "hechos": [
+    "Hernán Loayza Prado, de 52 años, era jefe de almacén de la municipalidad distrital de Santa Lucía del Valle, un distrito ficticio. Entre sus funciones estaba autorizar con su firma los vales de combustible para los vehículos municipales.",
+    "Entre febrero y abril de 2024, el grifo El Tambo despachó 36 vales de 10 galones firmados a nombre de Loayza para vehículos cuyas placas no pertenecen a la flota municipal. El valor total fue de S/ 5760.",
+    "El administrador del grifo anotaba las placas en un cuaderno. Declaró que en dos ocasiones Loayza llegó en persona a cargar una camioneta particular con esos vales.",
+    "El talonario se guardaba en el escritorio de Loayza. La asistente de almacén, Nélida Cárdenas, tenía copia de la llave."
+  ],
+  "puntos_controvertidos": [
+    "Si Loayza firmó y usó los 36 vales, o si otra persona tomó el talonario.",
+    "Si el administrador del grifo lo reconoció con certeza.",
+    "Si las firmas de los vales son de Loayza.",
+    "Si la asistente de almacén tiene algún interés en perjudicarlo."
+  ],
+  "teorias": {
+    "fiscalia": {
+      "relato": "Hernán Loayza aprovechó su cargo para autorizar combustible municipal que terminó en vehículos particulares. Lo hizo durante tres meses y en dos ocasiones cargó él mismo una camioneta ajena a la municipalidad.",
+      "proposiciones": [
+        "Loayza era el encargado de autorizar los vales.",
+        "Los 36 vales llevan su nombre y una firma.",
+        "Las placas atendidas no son de la flota municipal.",
+        "El administrador del grifo lo vio usar esos vales dos veces."
+      ],
+      "debilidades": [
+        "La asistente también tenía llave del escritorio.",
+        "La pericia contable no identifica quién recibió el combustible.",
+        "La pericia grafotécnica de la defensa no atribuye la firma a Loayza."
+      ]
+    },
+    "defensa": {
+      "relato": "Loayza cumplió siempre el procedimiento. Alguien con acceso a su escritorio tomó el talonario y usó su nombre. La Fiscalía eligió al firmante sin averiguar quién recibió el combustible.",
+      "proposiciones": [
+        "Más de una persona tenía acceso al talonario.",
+        "No se identificó a los conductores de los vehículos particulares.",
+        "La firma del vale 0412 presenta diferencias con la de Loayza."
+      ],
+      "debilidades": [
+        "Loayza nunca denunció la pérdida del talonario.",
+        "El administrador del grifo lo identifica.",
+        "Su propio perito no concluye que la firma sea falsa."
+      ]
+    }
+  },
+  "declarantes": [
+    {
+      "id": "loayza",
+      "nombre": "Hernán Loayza Prado",
+      "condicion": "acusado",
+      "ofrecido_por": null,
+      "descripcion": "Exjefe de almacén, 52 años. Aceptó declarar en juicio."
+    },
+    {
+      "id": "cardenas",
+      "nombre": "Nélida Cárdenas Soto",
+      "condicion": "testigo",
+      "ofrecido_por": "fiscalia",
+      "descripcion": "Asistente de almacén. Detectó los vales y avisó a la gerencia."
+    },
+    {
+      "id": "bravo",
+      "nombre": "Óscar Bravo Tello",
+      "condicion": "testigo",
+      "ofrecido_por": "fiscalia",
+      "descripcion": "Administrador del grifo El Tambo."
+    },
+    {
+      "id": "valdez",
+      "nombre": "Irma Valdez Rojas",
+      "condicion": "perito",
+      "ofrecido_por": "fiscalia",
+      "descripcion": "Perito contable que comparó los vales con el registro de la flota."
+    },
+    {
+      "id": "mendivil",
+      "nombre": "Raúl Mendívil Cano",
+      "condicion": "testigo",
+      "ofrecido_por": "defensa",
+      "descripcion": "Chofer municipal que trabajó con el acusado."
+    },
+    {
+      "id": "arce",
+      "nombre": "Tomás Arce León",
+      "condicion": "perito",
+      "ofrecido_por": "defensa",
+      "descripcion": "Perito grafotécnico de parte que examinó la firma del vale 0412."
+    }
+  ],
+  "declaraciones_previas": [
+    {
+      "id": "declaracion-loayza",
+      "declarante": "loayza",
+      "documento": "Declaración ante la Fiscalía, con presencia de su abogado",
+      "fecha": "2024-06-10",
+      "fragmentos": [
+        {
+          "id": "loayza-procedimiento",
+          "texto": "El chofer pedía el vale, yo revisaba la placa, llenaba el formato y firmaba. El talonario lo guardaba en mi escritorio."
+        },
+        {
+          "id": "loayza-llave",
+          "texto": "Nélida tenía copia de la llave. Yo nunca denuncié que faltara un talonario porque no me di cuenta."
+        }
+      ]
+    },
+    {
+      "id": "declaracion-cardenas",
+      "declarante": "cardenas",
+      "documento": "Declaración ante la Fiscalía",
+      "fecha": "2024-05-20",
+      "fragmentos": [
+        {
+          "id": "cardenas-descanso",
+          "texto": "El 12 de marzo no fui a trabajar, estaba con descanso médico. Los vales de ese día los vi después, en el registro."
+        },
+        {
+          "id": "cardenas-puesto",
+          "texto": "Cuando lo suspendieron me encargaron la jefatura por dos meses. Yo no la pedí."
+        }
+      ]
+    },
+    {
+      "id": "declaracion-bravo",
+      "declarante": "bravo",
+      "documento": "Declaración ante la Fiscalía",
+      "fecha": "2024-05-22",
+      "fragmentos": [
+        {
+          "id": "bravo-reconoce",
+          "texto": "El señor Loayza vino dos veces en una camioneta gris con esos vales. Lo conozco porque trataba con el grifo."
+        },
+        {
+          "id": "bravo-cuaderno",
+          "texto": "Yo anoto la placa de cada carro en un cuaderno. Como no coincidían con la lista que nos dio la municipalidad, llamé por teléfono para avisar."
+        }
+      ]
+    },
+    {
+      "id": "informe-valdez",
+      "declarante": "valdez",
+      "documento": "Informe pericial contable",
+      "fecha": "2024-08-05",
+      "fragmentos": [
+        {
+          "id": "valdez-conclusion",
+          "texto": "Se verificaron 36 vales por 360 galones, equivalentes a S/ 5760, atendidos a placas ajenas a la flota municipal."
+        },
+        {
+          "id": "valdez-limites",
+          "texto": "No se tuvo a la vista el registro de ingreso al almacén ni las grabaciones del grifo. El informe no determina quién recibió el combustible."
+        }
+      ]
+    },
+    {
+      "id": "declaracion-mendivil",
+      "declarante": "mendivil",
+      "documento": "Declaración ante la Fiscalía",
+      "fecha": "2024-06-18",
+      "fragmentos": [
+        {
+          "id": "mendivil-trato",
+          "texto": "A mí el señor Loayza siempre me pidió la placa antes de darme un vale. De los otros vales no sé nada."
+        }
+      ]
+    },
+    {
+      "id": "informe-arce",
+      "declarante": "arce",
+      "documento": "Informe pericial grafotécnico de parte",
+      "fecha": "2024-09-12",
+      "fragmentos": [
+        {
+          "id": "arce-conclusion",
+          "texto": "La firma del vale 0412 presenta diferencias de presión e inclinación con las muestras de H. L. P. Con el material disponible no es posible atribuir ni descartar su autoría."
+        }
+      ]
+    }
+  ],
+  "turnos": [
+    {
+      "id": "t01",
+      "declarante": "loayza",
+      "tipo_examen": "directo",
+      "contexto": "El acusado aceptó declarar. Su abogado ya le preguntó por el cargo que ocupaba y desde cuándo.",
+      "pregunta": "¿Qué pasos seguía usted para entregar un vale de combustible?",
+      "es_objetable": false,
+      "causal_principal": null,
+      "causales_alternativas": [],
+      "base": {
+        "tipo": "mixta",
+        "normas": [
+          {
+            "cita": "art. 376.2.a CPP",
+            "relacion": "apoyo",
+            "contenido": "El acusado que acepta declarar aporta relatos, aclaraciones y explicaciones sobre su caso."
+          },
+          {
+            "cita": "art. 376.2.c CPP",
+            "relacion": "apoyo",
+            "contenido": "Las preguntas al acusado deben ser directas, claras, pertinentes y útiles."
+          }
+        ],
+        "nota": "Es una pregunta abierta de su propio abogado sobre hechos del caso. Cumple la exigencia de ser directa, clara, pertinente y útil.",
+        "verificar": []
+      },
+      "admite_pase_tactico": false,
+      "pase_tactico": null,
+      "conceptos_clave": [
+        {
+          "id": "abierta",
+          "etiqueta": "Es abierta y no sugiere la respuesta",
+          "obligatorio": true,
+          "variantes": [
+            "abierta",
+            "no sugiere",
+            "no contiene la respuesta",
+            "no induce"
+          ]
+        },
+        {
+          "id": "pertinente",
+          "etiqueta": "Se refiere al procedimiento discutido en el caso",
+          "obligatorio": true,
+          "variantes": [
+            "pertinente",
+            "relacionad",
+            "relacion con los hechos",
+            "tema del caso",
+            "materia del juicio",
+            "procedimiento"
+          ]
+        }
+      ],
+      "opciones_fundamento": [
+        {
+          "id": "a",
+          "texto": "La pregunta permite que el acusado se justifique delante del juez.",
+          "calidad": "invalido"
+        },
+        {
+          "id": "b",
+          "texto": "El acusado ya habló del tema ante la Fiscalía y no debe repetirlo.",
+          "calidad": "invalido"
+        },
+        {
+          "id": "c",
+          "texto": "La forma de entregar los vales no guarda relación con la acusación.",
+          "calidad": "invalido"
+        }
+      ],
+      "fundamento_modelo": "No corresponde objetar. La pregunta es abierta, no sugiere la respuesta y se refiere al procedimiento de los vales, que es pertinente para el caso.",
+      "explicacion": "El acusado tiene derecho a explicar su versión cuando acepta declarar. Que ya lo haya dicho ante la Fiscalía no vuelve repetitiva la pregunta: lo que cuenta es lo declarado en el juicio. Además, a la Fiscalía le conviene que el acusado admita que él llenaba y firmaba los vales.",
+      "decision_juez": {
+        "resultado": "no_ha_lugar",
+        "motivacion": "No ha lugar. La pregunta es abierta y pertinente. Conteste, señor Loayza."
+      },
+      "respuesta": "El chofer pedía el vale, yo revisaba la placa, llenaba el formato y firmaba.",
+      "referencias": [
+        "loayza-procedimiento"
+      ]
+    },
+    {
+      "id": "t02",
+      "declarante": "loayza",
+      "tipo_examen": "directo",
+      "contexto": "El acusado terminó de describir el procedimiento. Su abogado pasa al destino de los vales.",
+      "pregunta": "Usted nunca se quedó con un vale para uso personal, ¿verdad?",
+      "es_objetable": true,
+      "causal_principal": "sugestiva",
+      "causales_alternativas": [],
+      "base": {
+        "tipo": "legal_expresa",
+        "normas": [
+          {
+            "cita": "art. 376.2.d CPP",
+            "relacion": "expresa",
+            "contenido": "En el examen del acusado no se permiten preguntas capciosas, impertinentes ni con respuestas sugeridas."
+          },
+          {
+            "cita": "art. 88.4 CPP",
+            "relacion": "expresa",
+            "contenido": "Las preguntas al imputado deben ser claras y precisas. No se admiten las ambiguas, capciosas o sugestivas, ni se le puede coactar o hacer reconvenciones para obtener su confesión."
+          }
+        ],
+        "nota": "Pregunta el propio abogado del acusado. La duda sobre las sugestivas al acusado se refiere a la parte contraria; aquí no se presenta.",
+        "verificar": []
+      },
+      "admite_pase_tactico": false,
+      "pase_tactico": null,
+      "conceptos_clave": [
+        {
+          "id": "respuesta-sugerida",
+          "etiqueta": "La pregunta contiene la respuesta",
+          "obligatorio": true,
+          "variantes": [
+            "contiene la respuesta",
+            "contiene su respuesta",
+            "sugiere la respuesta",
+            "respuesta sugerida",
+            "respuestas sugeridas",
+            "induce la respuesta",
+            "incluye la respuesta",
+            "le da la respuesta",
+            "pone la respuesta",
+            "lleva la respuesta",
+            "trae la respuesta",
+            "pone en boca"
+          ]
+        },
+        {
+          "id": "examen-directo",
+          "etiqueta": "Pregunta su propio abogado, en examen directo",
+          "obligatorio": true,
+          "variantes": [
+            "examen directo",
+            "interrogatorio directo",
+            "su propio abogado",
+            "su abogado",
+            "su propia defensa",
+            "su defensa",
+            "su propio patrocinado",
+            "su patrocinado",
+            "su cliente"
+          ]
+        },
+        {
+          "id": "norma",
+          "etiqueta": "Citar el art. 376.2.d",
+          "obligatorio": false,
+          "variantes": [
+            "376"
+          ]
+        }
+      ],
+      "opciones_fundamento": [
+        {
+          "id": "a",
+          "texto": "El abogado interroga a su propio patrocinado y la pregunta contiene la respuesta que espera.",
+          "calidad": "solido",
+          "causales": [
+            "sugestiva"
+          ]
+        },
+        {
+          "id": "b",
+          "texto": "La pregunta es cerrada y muy favorable para el acusado.",
+          "calidad": "debil"
+        },
+        {
+          "id": "c",
+          "texto": "El acusado no puede negar los hechos que se le imputan.",
+          "calidad": "invalido"
+        }
+      ],
+      "fundamento_modelo": "Objeción, pregunta sugestiva. Es examen directo de su propio patrocinado y la pregunta contiene la respuesta. El art. 376.2.d no permite respuestas sugeridas.",
+      "explicacion": "El abogado declara y el acusado solo asiente, justo en el punto central del caso. La forma correcta sería «¿qué hizo usted con los vales?». Que la pregunta sea cerrada o favorable no basta como fundamento: el problema es que trae la respuesta.",
+      "decision_juez": {
+        "resultado": "ha_lugar",
+        "motivacion": "Ha lugar. La pregunta sugiere la respuesta. Reformule, señor abogado."
+      },
+      "respuesta": "Nunca, señor juez. Jamás me quedé con nada.",
+      "referencias": [
+        "loayza-procedimiento"
+      ]
+    },
+    {
+      "id": "t03",
+      "declarante": "cardenas",
+      "tipo_examen": "contrainterrogatorio",
+      "contexto": "La testigo ya contó en el examen directo cómo encontró los vales. Ahora pregunta la defensa.",
+      "pregunta": "¿No le da vergüenza venir a mentir para quedarse con el puesto de su jefe?",
+      "es_objetable": true,
+      "causal_principal": "ofensiva_presion",
+      "causales_alternativas": [
+        {
+          "causal": "argumentativa",
+          "motivo": "El abogado no pide información: acusa a la testigo y discute con ella."
+        }
+      ],
+      "base": {
+        "tipo": "legal_expresa",
+        "normas": [
+          {
+            "cita": "art. 378.4 CPP",
+            "relacion": "expresa",
+            "contenido": "El juez evita que el declarante conteste preguntas capciosas, sugestivas o impertinentes, y procura que el interrogatorio se haga sin presiones indebidas ni ofensas a la dignidad."
+          }
+        ],
+        "nota": "El Código ordena que el interrogatorio se conduzca sin presiones indebidas y sin ofender la dignidad de las personas.",
+        "verificar": []
+      },
+      "admite_pase_tactico": false,
+      "pase_tactico": null,
+      "conceptos_clave": [
+        {
+          "id": "ofensa",
+          "etiqueta": "La pregunta insulta o humilla a la testigo",
+          "obligatorio": true,
+          "causales": [
+            "ofensiva_presion"
+          ],
+          "variantes": [
+            "ofend",
+            "ofens",
+            "insult",
+            "humill",
+            "dignidad",
+            "agrav",
+            "maltrat",
+            "intimid",
+            "hostig",
+            "falta el respeto"
+          ]
+        },
+        {
+          "id": "acusacion",
+          "etiqueta": "La llama mentirosa en vez de preguntarle por hechos",
+          "obligatorio": true,
+          "causales": [
+            "ofensiva_presion",
+            "argumentativa"
+          ],
+          "variantes": [
+            "mentir",
+            "mentiros",
+            "miente",
+            "verguenza",
+            "acusa",
+            "la descalific"
+          ]
+        },
+        {
+          "id": "no-pregunta",
+          "etiqueta": "No busca información, sino discutir",
+          "obligatorio": true,
+          "causales": [
+            "argumentativa"
+          ],
+          "variantes": [
+            "no busca informacion",
+            "no pide informacion",
+            "no pregunta por hechos",
+            "discut",
+            "argument",
+            "alegato"
+          ]
+        },
+        {
+          "id": "norma",
+          "etiqueta": "Citar el art. 378.4",
+          "obligatorio": false,
+          "variantes": [
+            "378"
+          ]
+        }
+      ],
+      "opciones_fundamento": [
+        {
+          "id": "a",
+          "texto": "Llama mentirosa a la testigo y busca humillarla. Eso ofende su dignidad.",
+          "calidad": "solido",
+          "causales": [
+            "ofensiva_presion"
+          ]
+        },
+        {
+          "id": "b",
+          "texto": "El abogado no pregunta por hechos: acusa a la testigo de mentir y discute con ella.",
+          "calidad": "solido",
+          "causales": [
+            "argumentativa"
+          ]
+        },
+        {
+          "id": "c",
+          "texto": "El tono del abogado me parece inadecuado.",
+          "calidad": "debil"
+        },
+        {
+          "id": "d",
+          "texto": "El posible interés de la testigo en el puesto no se puede tocar en juicio.",
+          "calidad": "invalido"
+        }
+      ],
+      "fundamento_modelo": "Objeción, pregunta ofensiva. Llama mentirosa a la testigo y busca humillarla. El art. 378.4 exige respetar la dignidad de las personas.",
+      "explicacion": "El tema es legítimo: la defensa puede explorar si la testigo se benefició con la suspensión de su jefe. Lo que no puede es insultarla. La forma correcta sería «¿a usted le encargaron la jefatura después de la suspensión?». Por eso el fundamento debe atacar la forma y no el tema.",
+      "decision_juez": {
+        "resultado": "ha_lugar",
+        "motivacion": "Ha lugar. Señor abogado, diríjase a la testigo con respeto y pregunte por hechos."
+      },
+      "respuesta": "Yo... yo no estoy mintiendo. No es justo que me diga eso.",
+      "referencias": [
+        "cardenas-puesto"
+      ]
+    },
+    {
+      "id": "t04",
+      "declarante": "cardenas",
+      "tipo_examen": "contrainterrogatorio",
+      "contexto": "La defensa continúa el contrainterrogatorio y pasa a los vales fechados el 12 de marzo.",
+      "pregunta": "El 12 de marzo usted estaba con descanso médico, ¿correcto?",
+      "es_objetable": false,
+      "causal_principal": null,
+      "causales_alternativas": [],
+      "base": {
+        "tipo": "legal_expresa",
+        "normas": [
+          {
+            "cita": "art. 170.6 CPP",
+            "relacion": "expresa",
+            "contenido": "Las preguntas capciosas, impertinentes o sugestivas al testigo son inadmisibles, salvo las sugestivas en el contrainterrogatorio."
+          },
+          {
+            "cita": "art. 378.8 CPP",
+            "relacion": "apoyo",
+            "contenido": "En el contrainterrogatorio se puede confrontar al testigo o perito con sus propios dichos."
+          }
+        ],
+        "nota": "La testigo fue ofrecida por la Fiscalía y pregunta la defensa: es contrainterrogatorio y la sugestiva está permitida.",
+        "verificar": [
+          "[VERIFICAR] El art. 378.4 menciona las sugestivas sin distinguir el tipo de examen. La lectura aquí adoptada da preferencia a la excepción expresa del art. 170.6."
+        ]
+      },
+      "admite_pase_tactico": false,
+      "pase_tactico": null,
+      "conceptos_clave": [
+        {
+          "id": "contrainterrogatorio",
+          "etiqueta": "Es contrainterrogatorio, donde la sugestiva está permitida",
+          "obligatorio": true,
+          "variantes": [
+            "contrainterrogatorio",
+            "contraexamen",
+            "contra examen",
+            "contra interrogatorio"
+          ]
+        },
+        {
+          "id": "fiel",
+          "etiqueta": "Respeta lo que la testigo declaró antes",
+          "obligatorio": true,
+          "variantes": [
+            "ya declaro",
+            "ella declaro",
+            "lo declaro",
+            "declaracion previa",
+            "declaracion anterior",
+            "declaracion fiscal",
+            "coincide con",
+            "consta en su declaracion",
+            "ya lo dijo"
+          ]
+        }
+      ],
+      "opciones_fundamento": [
+        {
+          "id": "a",
+          "texto": "La pregunta le indica a la testigo lo que debe contestar.",
+          "calidad": "invalido"
+        },
+        {
+          "id": "b",
+          "texto": "La salud de la testigo es un asunto privado y ajeno al caso.",
+          "calidad": "invalido"
+        },
+        {
+          "id": "c",
+          "texto": "La pregunta busca restarle valor a la testigo de la Fiscalía.",
+          "calidad": "invalido"
+        }
+      ],
+      "fundamento_modelo": "No corresponde objetar. Es contrainterrogatorio, donde la pregunta sugestiva está permitida, y coincide con lo que consta en su declaración previa.",
+      "explicacion": "La respuesta perjudica a la Fiscalía, porque limita lo que la testigo pudo ver. Eso no la vuelve objetable. No se indaga su salud, sino si estuvo presente. El daño se repara en el nuevo examen: ella nunca dijo haber visto la entrega, sino que encontró los vales en el registro.",
+      "decision_juez": {
+        "resultado": "no_ha_lugar",
+        "motivacion": "No ha lugar. Es contrainterrogatorio y se pregunta si la testigo estuvo presente. Conteste."
+      },
+      "respuesta": "Sí, ese día no fui a trabajar.",
+      "referencias": [
+        "cardenas-descanso"
+      ]
+    },
+    {
+      "id": "t05",
+      "declarante": "bravo",
+      "tipo_examen": "contrainterrogatorio",
+      "contexto": "El testigo acaba de mencionar los vales, el cuaderno donde anota las placas y su llamada a la municipalidad.",
+      "pregunta": "¿Y qué hicieron después con eso?",
+      "es_objetable": true,
+      "causal_principal": "ambigua",
+      "causales_alternativas": [],
+      "base": {
+        "tipo": "tecnica_litigacion",
+        "normas": [
+          {
+            "cita": "art. 376.2.c CPP",
+            "relacion": "apoyo",
+            "contenido": "Las preguntas al acusado deben ser directas, claras, pertinentes y útiles."
+          },
+          {
+            "cita": "art. 378.2 CPP",
+            "relacion": "por_remision",
+            "contenido": "El examen de los testigos sigue, en lo pertinente, las reglas del interrogatorio del acusado."
+          }
+        ],
+        "nota": "El Código no nombra la pregunta ambigua al regular el examen de testigos. Se apoya en la exigencia de claridad.",
+        "verificar": [
+          "[VERIFICAR] La prohibición expresa de las preguntas ambiguas está en el art. 88.4, que se refiere al imputado. Al testigo llega por la remisión del art. 378.2 a la exigencia de claridad."
+        ]
+      },
+      "admite_pase_tactico": false,
+      "pase_tactico": null,
+      "conceptos_clave": [
+        {
+          "id": "imprecision",
+          "etiqueta": "No se sabe a qué se refiere «eso» o quiénes «hicieron»",
+          "obligatorio": true,
+          "variantes": [
+            "no precisa",
+            "no se sabe",
+            "no queda claro",
+            "no se entiende",
+            "no aclara",
+            "no especifica",
+            "no indica",
+            "impreci",
+            "varios sentidos",
+            "varias cosas"
+          ]
+        },
+        {
+          "id": "referente",
+          "etiqueta": "Señalar las posibles interpretaciones",
+          "obligatorio": true,
+          "variantes": [
+            "vales",
+            "cuaderno",
+            "llamada",
+            "quien",
+            "quienes",
+            "a que se refiere"
+          ]
+        },
+        {
+          "id": "remedio",
+          "etiqueta": "Pedir que la pregunta se precise",
+          "obligatorio": false,
+          "variantes": [
+            "precise",
+            "reformul",
+            "aclare"
+          ]
+        }
+      ],
+      "opciones_fundamento": [
+        {
+          "id": "a",
+          "texto": "No precisa si habla de los vales, del cuaderno o de la llamada, ni quiénes debían hacer algo.",
+          "calidad": "solido",
+          "causales": [
+            "ambigua"
+          ]
+        },
+        {
+          "id": "b",
+          "texto": "La pregunta es confusa.",
+          "calidad": "debil"
+        },
+        {
+          "id": "c",
+          "texto": "El testigo no tiene por qué saber qué pasó después.",
+          "calidad": "invalido"
+        }
+      ],
+      "fundamento_modelo": "Objeción, pregunta ambigua. No precisa si se refiere a los vales, al cuaderno o a la llamada, ni a quiénes. Pido que se reformule.",
+      "explicacion": "El testigo contestará según lo que él entienda, y la defensa podrá usar esa respuesta para otro tema. Decir solo que es confusa se queda corto: conviene mostrarle al juez qué interpretaciones caben.",
+      "decision_juez": {
+        "resultado": "ha_lugar",
+        "motivacion": "Ha lugar. Precise a qué hecho y a qué personas se refiere, señor abogado."
+      },
+      "respuesta": "Nada, ahí quedó. No sé qué hicieron ellos.",
+      "referencias": [
+        "bravo-cuaderno"
+      ]
+    },
+    {
+      "id": "t06",
+      "declarante": "valdez",
+      "tipo_examen": "contrainterrogatorio",
+      "contexto": "La perito ya expuso su informe y contestó las preguntas de la Fiscalía. Ahora pregunta la defensa.",
+      "pregunta": "¿Qué documentos no tuvo a la vista al preparar su informe?",
+      "es_objetable": false,
+      "causal_principal": null,
+      "causales_alternativas": [],
+      "base": {
+        "tipo": "mixta",
+        "normas": [
+          {
+            "cita": "art. 181.1 CPP",
+            "relacion": "apoyo",
+            "contenido": "El examen del perito busca explicar mejor la comprobación que hizo, sus fundamentos y su conclusión."
+          },
+          {
+            "cita": "art. 378.9 CPP",
+            "relacion": "apoyo",
+            "contenido": "Los testigos y peritos expresan la razón de sus informaciones y el origen de su conocimiento."
+          }
+        ],
+        "nota": "Preguntar por los límites del material examinado forma parte del examen de los fundamentos de la pericia.",
+        "verificar": []
+      },
+      "admite_pase_tactico": false,
+      "pase_tactico": null,
+      "conceptos_clave": [
+        {
+          "id": "fundamentos",
+          "etiqueta": "Pregunta por los fundamentos o límites de la pericia",
+          "obligatorio": true,
+          "variantes": [
+            "fundament",
+            "limite",
+            "alcance",
+            "sustento",
+            "material que examino",
+            "base de su informe",
+            "base de la pericia"
+          ]
+        },
+        {
+          "id": "perito-conoce",
+          "etiqueta": "La perito puede responder sobre su propio trabajo",
+          "obligatorio": true,
+          "variantes": [
+            "perito",
+            "pericia",
+            "su propio informe",
+            "su informe",
+            "su trabajo"
+          ]
+        }
+      ],
+      "opciones_fundamento": [
+        {
+          "id": "a",
+          "texto": "La pregunta insinúa que la perito ocultó información.",
+          "calidad": "invalido"
+        },
+        {
+          "id": "b",
+          "texto": "La perito solo puede hablar de los documentos que sí revisó.",
+          "calidad": "invalido"
+        },
+        {
+          "id": "c",
+          "texto": "La Fiscalía decide qué documentos se entregan, así que no se debe discutir en juicio.",
+          "calidad": "invalido"
+        }
+      ],
+      "fundamento_modelo": "No corresponde objetar. La pregunta apunta a los límites de la pericia y la perito puede responder sobre su propio informe.",
+      "explicacion": "Contrastar qué se revisó y qué no es la forma normal de medir el peso de una pericia. El informe ya reconoce esos límites, así que objetar solo daría la impresión de que la Fiscalía los quiere esconder.",
+      "decision_juez": {
+        "resultado": "no_ha_lugar",
+        "motivacion": "No ha lugar. La pregunta se refiere a los fundamentos de la pericia. Conteste, señora perito."
+      },
+      "respuesta": "No tuve el registro de ingreso al almacén ni las grabaciones del grifo.",
+      "referencias": [
+        "valdez-limites"
+      ]
+    },
+    {
+      "id": "t07",
+      "declarante": "valdez",
+      "tipo_examen": "contrainterrogatorio",
+      "contexto": "La perito dijo que calculó 360 galones a partir de los 36 vales. Nadie ha cuestionado hasta ahora esa suma.",
+      "pregunta": "¿Cuándo dejó usted de ajustar sus cifras a pedido de la Fiscalía?",
+      "es_objetable": true,
+      "causal_principal": "capciosa",
+      "causales_alternativas": [
+        {
+          "causal": "falta_fundamento",
+          "motivo": "La pregunta da por cierto que la perito ajustaba cifras, un hecho que nadie introdujo ni acreditó en el juicio."
+        }
+      ],
+      "base": {
+        "tipo": "legal_expresa",
+        "normas": [
+          {
+            "cita": "art. 378.4 CPP",
+            "relacion": "expresa",
+            "contenido": "El juez evita que el declarante conteste preguntas capciosas, sugestivas o impertinentes, y procura que el interrogatorio se haga sin presiones indebidas ni ofensas a la dignidad."
+          }
+        ],
+        "nota": "El art. 378.4 prohíbe las preguntas capciosas a cualquier declarante, también en el contrainterrogatorio.",
+        "verificar": []
+      },
+      "admite_pase_tactico": false,
+      "pase_tactico": null,
+      "conceptos_clave": [
+        {
+          "id": "premisa",
+          "etiqueta": "La pregunta da por cierto que ajustaba las cifras",
+          "obligatorio": true,
+          "variantes": [
+            "da por cierto",
+            "da por hecho",
+            "da por sentado",
+            "asume",
+            "presupone",
+            "premisa",
+            "supone que"
+          ]
+        },
+        {
+          "id": "trampa",
+          "etiqueta": "Cualquier respuesta la perjudica",
+          "obligatorio": true,
+          "causales": [
+            "capciosa"
+          ],
+          "variantes": [
+            "cualquier respuesta",
+            "cualquiera sea la respuesta",
+            "conteste lo que conteste",
+            "responda lo que responda",
+            "trampa",
+            "engañ",
+            "induce a error"
+          ]
+        },
+        {
+          "id": "no-acreditado",
+          "etiqueta": "Ese hecho no se acreditó en el juicio",
+          "obligatorio": true,
+          "causales": [
+            "falta_fundamento"
+          ],
+          "variantes": [
+            "no se acredito",
+            "no esta acreditad",
+            "no se ha acreditad",
+            "no se probo",
+            "no esta probad",
+            "no se ha probad",
+            "sin sustento",
+            "sin prueba",
+            "nadie lo acredito",
+            "nada lo acredita",
+            "ninguna prueba"
+          ]
+        },
+        {
+          "id": "norma",
+          "etiqueta": "Citar el art. 378.4",
+          "obligatorio": false,
+          "variantes": [
+            "378"
+          ]
+        }
+      ],
+      "opciones_fundamento": [
+        {
+          "id": "a",
+          "texto": "La pregunta da por cierto que la perito ajustaba cifras. Cualquier respuesta la haría admitirlo.",
+          "calidad": "solido",
+          "causales": [
+            "capciosa"
+          ]
+        },
+        {
+          "id": "b",
+          "texto": "La pregunta da por cierto un ajuste de cifras que no se acreditó en el juicio.",
+          "calidad": "solido",
+          "causales": [
+            "falta_fundamento"
+          ]
+        },
+        {
+          "id": "c",
+          "texto": "La pregunta es injusta con la perito.",
+          "calidad": "debil"
+        },
+        {
+          "id": "d",
+          "texto": "La defensa no puede cuestionar la imparcialidad de un perito.",
+          "calidad": "invalido"
+        }
+      ],
+      "fundamento_modelo": "Objeción, pregunta capciosa. Da por cierto que la perito ajustaba sus cifras a pedido de la Fiscalía, y cualquier respuesta la haría admitirlo.",
+      "explicacion": "Si contesta con una fecha, admite el ajuste; si dice «no he dejado», también. Es la estructura típica de la pregunta capciosa. La defensa sí puede cuestionar la imparcialidad, pero con hechos: «¿alguien le pidió cambiar una cifra?». Alegar que es ofensiva es más débil, porque el defecto está en la premisa.",
+      "decision_juez": {
+        "resultado": "ha_lugar",
+        "motivacion": "Ha lugar. La pregunta parte de un hecho no establecido y no admite una respuesta leal. Reformule, señor abogado."
+      },
+      "respuesta": "No, yo no... Yo no he dejado de hacer nada. Mis cifras están bien.",
+      "referencias": [
+        "valdez-conclusion"
+      ]
+    },
+    {
+      "id": "t08",
+      "declarante": "mendivil",
+      "tipo_examen": "directo",
+      "contexto": "El testigo contó que manejaba un camión municipal y que pedía sus vales al acusado.",
+      "pregunta": "¿Cree usted que el señor Loayza sería capaz de quedarse con algo ajeno?",
+      "es_objetable": true,
+      "causal_principal": "especulativa_opinion",
+      "causales_alternativas": [],
+      "base": {
+        "tipo": "legal_expresa",
+        "normas": [
+          {
+            "cita": "art. 166.3 CPP",
+            "relacion": "expresa",
+            "contenido": "El testigo no puede expresar sus conceptos u opiniones personales sobre los hechos y responsabilidades, salvo que sea testigo técnico."
+          },
+          {
+            "cita": "art. 166.1 CPP",
+            "relacion": "apoyo",
+            "contenido": "La declaración del testigo versa sobre lo que percibió en relación con los hechos objeto de prueba."
+          }
+        ],
+        "nota": "Es la opinión personal de un testigo común sobre la responsabilidad del acusado.",
+        "verificar": []
+      },
+      "admite_pase_tactico": false,
+      "pase_tactico": null,
+      "conceptos_clave": [
+        {
+          "id": "opinion",
+          "etiqueta": "Pide una opinión personal",
+          "obligatorio": true,
+          "variantes": [
+            "opinion",
+            "opinar",
+            "opine",
+            "lo que cree",
+            "creencia",
+            "especul",
+            "supon",
+            "parecer personal"
+          ]
+        },
+        {
+          "id": "no-hechos",
+          "etiqueta": "No pregunta por hechos que el testigo percibió",
+          "obligatorio": true,
+          "variantes": [
+            "no por hechos",
+            "no sobre hechos",
+            "no pregunta por hechos",
+            "no pregunta por un hecho",
+            "no es un hecho",
+            "percib",
+            "percep",
+            "hechos que vio",
+            "hechos que presencio",
+            "no le consta"
+          ]
+        },
+        {
+          "id": "norma",
+          "etiqueta": "Citar el art. 166",
+          "obligatorio": false,
+          "variantes": [
+            "166"
+          ]
+        }
+      ],
+      "opciones_fundamento": [
+        {
+          "id": "a",
+          "texto": "Se pide al testigo su opinión personal sobre el acusado, no hechos que haya percibido.",
+          "calidad": "solido",
+          "causales": [
+            "especulativa_opinion"
+          ]
+        },
+        {
+          "id": "b",
+          "texto": "El testigo es compañero del acusado y va a favorecerlo.",
+          "calidad": "debil"
+        },
+        {
+          "id": "c",
+          "texto": "El testigo ya declaró ante la Fiscalía que no sabía nada.",
+          "calidad": "invalido"
+        }
+      ],
+      "fundamento_modelo": "Objeción, pide una opinión. El testigo debe declarar sobre hechos que percibió, no sobre lo que cree del acusado. Lo impide el art. 166.3.",
+      "explicacion": "La respuesta no prueba nada sobre los 36 vales y busca crear simpatía. La amistad entre ambos es un tema para el contrainterrogatorio, no una causal de objeción. El testigo sí podría contar cómo le entregaba los vales a él, porque eso lo vivió.",
+      "decision_juez": {
+        "resultado": "ha_lugar",
+        "motivacion": "Ha lugar. El testigo declara sobre hechos. Pase a otra pregunta, señor abogado."
+      },
+      "respuesta": "No, para nada. Es la persona más honrada que conozco.",
+      "referencias": [
+        "mendivil-trato"
+      ]
+    },
+    {
+      "id": "t09",
+      "declarante": "mendivil",
+      "tipo_examen": "directo",
+      "contexto": "La defensa sigue con el mismo testigo y cambia de tema.",
+      "pregunta": "¿Qué obras inauguró la municipalidad durante ese año?",
+      "es_objetable": true,
+      "causal_principal": "impertinente",
+      "causales_alternativas": [],
+      "base": {
+        "tipo": "legal_expresa",
+        "normas": [
+          {
+            "cita": "art. 170.6 CPP",
+            "relacion": "expresa",
+            "contenido": "Las preguntas capciosas, impertinentes o sugestivas al testigo son inadmisibles, salvo las sugestivas en el contrainterrogatorio."
+          },
+          {
+            "cita": "art. 378.4 CPP",
+            "relacion": "expresa",
+            "contenido": "El juez evita que el declarante conteste preguntas capciosas, sugestivas o impertinentes, y procura que el interrogatorio se haga sin presiones indebidas ni ofensas a la dignidad."
+          }
+        ],
+        "nota": "La prohibición de las preguntas impertinentes consta en el Código para el testigo.",
+        "verificar": []
+      },
+      "admite_pase_tactico": true,
+      "pase_tactico": {
+        "conceptos_clave": [
+          {
+            "id": "inocua",
+            "etiqueta": "La respuesta no afecta la teoría de la Fiscalía",
+            "obligatorio": true,
+            "variantes": [
+              "inocu",
+              "no afecta",
+              "no perjudica",
+              "no daña",
+              "irrelevante",
+              "no aporta",
+              "no cambia nada",
+              "inofensiv"
+            ]
+          },
+          {
+            "id": "estrategia",
+            "etiqueta": "Conviene reservar las objeciones para lo importante",
+            "obligatorio": true,
+            "variantes": [
+              "reserv",
+              "credibilidad ante el juez",
+              "no interrumpir",
+              "guardar",
+              "objeciones importantes",
+              "lo importante",
+              "desgast"
+            ]
+          }
+        ],
+        "opciones": [
+          {
+            "id": "a",
+            "texto": "La respuesta no afecta mi teoría del caso y prefiero reservar la objeción para algo importante.",
+            "calidad": "solido"
+          },
+          {
+            "id": "b",
+            "texto": "No me molesta que el testigo hable un poco más.",
+            "calidad": "debil"
+          },
+          {
+            "id": "c",
+            "texto": "La pregunta es válida porque todo lo que hizo la municipalidad interesa al caso.",
+            "calidad": "invalido"
+          }
+        ],
+        "justificacion_modelo": "La pregunta es impertinente, pero la dejo pasar: la respuesta no afecta la teoría de la Fiscalía y prefiero reservar mis objeciones para lo importante.",
+        "riesgo": "Si la defensa insiste en esa línea, puede presentar al acusado como parte de una buena gestión. Conviene objetar a la segunda pregunta."
+      },
+      "conceptos_clave": [
+        {
+          "id": "sin-relacion",
+          "etiqueta": "No guarda relación con los hechos del juicio",
+          "obligatorio": true,
+          "variantes": [
+            "no guarda relacion",
+            "no tiene relacion",
+            "sin relacion",
+            "no tiene que ver",
+            "nada que ver",
+            "ajena",
+            "ajeno",
+            "no se vincula",
+            "irrelevante"
+          ]
+        },
+        {
+          "id": "objeto",
+          "etiqueta": "Precisar cuál es el objeto del juicio: los vales",
+          "obligatorio": true,
+          "variantes": [
+            "vales",
+            "combustible",
+            "objeto de prueba",
+            "objeto del juicio",
+            "peculado"
+          ]
+        },
+        {
+          "id": "norma",
+          "etiqueta": "Citar el art. 170.6 o el 378.4",
+          "obligatorio": false,
+          "variantes": [
+            "170",
+            "378"
+          ]
+        }
+      ],
+      "opciones_fundamento": [
+        {
+          "id": "a",
+          "texto": "Las obras de la municipalidad no tienen relación con el uso de los vales de combustible.",
+          "calidad": "solido",
+          "causales": [
+            "impertinente"
+          ]
+        },
+        {
+          "id": "b",
+          "texto": "La defensa está haciendo perder el tiempo a la audiencia.",
+          "calidad": "debil"
+        },
+        {
+          "id": "c",
+          "texto": "El testigo es chofer y no puede saber qué obras se inauguraron.",
+          "calidad": "invalido"
+        }
+      ],
+      "fundamento_modelo": "Objeción, pregunta impertinente. Las obras inauguradas no guardan relación con los vales de combustible, que son el objeto del juicio.",
+      "explicacion": "Una pregunta es pertinente si ayuda a probar o descartar un hecho del caso, o a valorar al declarante. Las obras no hacen ninguna de las dos cosas. También es razonable dejarla pasar: es inofensiva y quien objeta todo pierde peso ante el juez.",
+      "decision_juez": {
+        "resultado": "ha_lugar",
+        "motivacion": "Ha lugar. El tema es ajeno al objeto del juicio. Vuelva a los hechos, señor abogado."
+      },
+      "respuesta": "Un parque y la losa deportiva, si mal no recuerdo.",
+      "referencias": []
+    },
+    {
+      "id": "t10",
+      "declarante": "arce",
+      "tipo_examen": "directo",
+      "contexto": "El perito de parte explicó cómo comparó la firma del vale 0412 con las muestras. Todavía no ha dicho su conclusión.",
+      "pregunta": "Entonces, usted está seguro de que la firma del vale 0412 es falsa, ¿verdad?",
+      "es_objetable": true,
+      "causal_principal": "sugestiva",
+      "causales_alternativas": [
+        {
+          "causal": "tergiversacion",
+          "motivo": "El informe dice que no es posible atribuir ni descartar la autoría. La pregunta le atribuye una certeza que no contiene."
+        },
+        {
+          "causal": "capciosa",
+          "motivo": "La pregunta parte de una conclusión falsa sobre el informe y puede inducir a error."
+        }
+      ],
+      "base": {
+        "tipo": "legal_expresa",
+        "normas": [
+          {
+            "cita": "art. 378.4 CPP",
+            "relacion": "expresa",
+            "contenido": "El juez evita que el declarante conteste preguntas capciosas, sugestivas o impertinentes, y procura que el interrogatorio se haga sin presiones indebidas ni ofensas a la dignidad."
+          }
+        ],
+        "nota": "El perito fue ofrecido por la defensa y es la defensa quien pregunta. Es examen directo.",
+        "verificar": [
+          "[VERIFICAR] La excepción del art. 170.6 a favor de las sugestivas en el contrainterrogatorio se refiere al testigo. Aquí no influye, porque es examen directo."
+        ]
+      },
+      "admite_pase_tactico": true,
+      "pase_tactico": {
+        "conceptos_clave": [
+          {
+            "id": "informe-limita",
+            "etiqueta": "El propio informe no permite afirmar la falsedad",
+            "obligatorio": true,
+            "variantes": [
+              "no concluye",
+              "no es concluyente",
+              "no concluyente",
+              "no puede afirmar",
+              "no podra afirmar",
+              "ni descartar",
+              "no permite afirmar",
+              "no afirma"
+            ]
+          },
+          {
+            "id": "contra",
+            "etiqueta": "Podrá confrontarlo con su informe en el contrainterrogatorio",
+            "obligatorio": true,
+            "variantes": [
+              "contrainterrogatorio",
+              "contraexamen",
+              "confront",
+              "contradec",
+              "contradic"
+            ]
+          }
+        ],
+        "opciones": [
+          {
+            "id": "a",
+            "texto": "Su informe no permite afirmar la falsedad. Si dice que sí, lo confrontaré con él en el contrainterrogatorio.",
+            "calidad": "solido"
+          },
+          {
+            "id": "b",
+            "texto": "El perito de la defensa va a decir lo que le convenga.",
+            "calidad": "debil"
+          },
+          {
+            "id": "c",
+            "texto": "La pregunta es correcta porque los peritos pueden dar su opinión.",
+            "calidad": "invalido"
+          }
+        ],
+        "justificacion_modelo": "La pregunta es sugestiva, pero la dejo pasar: el informe no permite afirmar la falsedad y, si el perito se excede, podré confrontarlo con su propio informe.",
+        "riesgo": "El perito puede contestar que sí, y esa certeza quedará en el registro hasta el contrainterrogatorio."
+      },
+      "conceptos_clave": [
+        {
+          "id": "respuesta-sugerida",
+          "etiqueta": "La pregunta contiene la respuesta",
+          "obligatorio": true,
+          "causales": [
+            "sugestiva"
+          ],
+          "variantes": [
+            "contiene la respuesta",
+            "contiene su respuesta",
+            "sugiere la respuesta",
+            "respuesta sugerida",
+            "respuestas sugeridas",
+            "induce la respuesta",
+            "incluye la respuesta",
+            "le da la respuesta",
+            "pone la respuesta",
+            "lleva la respuesta",
+            "trae la respuesta",
+            "le dicta"
+          ]
+        },
+        {
+          "id": "examen-directo",
+          "etiqueta": "Es examen directo de un perito de la defensa",
+          "obligatorio": true,
+          "causales": [
+            "sugestiva"
+          ],
+          "variantes": [
+            "examen directo",
+            "interrogatorio directo",
+            "perito de la defensa",
+            "su propio perito",
+            "perito de parte",
+            "ofrecido por la defensa"
+          ]
+        },
+        {
+          "id": "dicho-real",
+          "etiqueta": "Precisar lo que concluye el informe",
+          "obligatorio": true,
+          "causales": [
+            "tergiversacion",
+            "capciosa"
+          ],
+          "variantes": [
+            "ni descartar",
+            "no concluye",
+            "no es posible atribuir",
+            "no permite atribuir",
+            "no afirma",
+            "no concluyente",
+            "no es concluyente"
+          ]
+        },
+        {
+          "id": "atribucion-falsa",
+          "etiqueta": "La pregunta atribuye al informe algo que no dice",
+          "obligatorio": true,
+          "causales": [
+            "tergiversacion",
+            "capciosa"
+          ],
+          "variantes": [
+            "tergivers",
+            "atribuye",
+            "distorsion",
+            "no dice",
+            "no corresponde",
+            "premisa falsa",
+            "conclusion falsa",
+            "induce a error",
+            "altera"
+          ]
+        }
+      ],
+      "opciones_fundamento": [
+        {
+          "id": "a",
+          "texto": "Es examen directo de un perito de la defensa y la pregunta contiene la respuesta.",
+          "calidad": "solido",
+          "causales": [
+            "sugestiva"
+          ]
+        },
+        {
+          "id": "b",
+          "texto": "La pregunta atribuye al informe una certeza falsa. El informe no concluye que la firma sea falsa.",
+          "calidad": "solido",
+          "causales": [
+            "tergiversacion",
+            "capciosa"
+          ]
+        },
+        {
+          "id": "c",
+          "texto": "El perito fue contratado por la defensa.",
+          "calidad": "debil"
+        },
+        {
+          "id": "d",
+          "texto": "Un perito no puede opinar sobre la autenticidad de una firma.",
+          "calidad": "invalido"
+        }
+      ],
+      "fundamento_modelo": "Objeción, pregunta sugestiva. Es examen directo de un perito de la defensa y la pregunta contiene la respuesta sobre la firma.",
+      "explicacion": "La pregunta tiene dos defectos: trae la respuesta y exagera el informe, que no atribuye ni descarta la autoría. Cualquiera de los dos fundamentos sirve si se explica bien. Que el perito haya sido contratado por la defensa influye en su credibilidad, no en la validez de la pregunta.",
+      "decision_juez": {
+        "resultado": "ha_lugar",
+        "motivacion": "Ha lugar. Pregunte al perito cuál es su conclusión, sin anticiparla."
+      },
+      "respuesta": "Seguro, no. Encontré diferencias en el trazo, pero no puedo afirmar que sea falsa.",
+      "referencias": [
+        "arce-conclusion"
+      ]
+    }
+  ]
+}

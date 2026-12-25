@@ -1,0 +1,239 @@
+{
+  "version_esquema": "1.0",
+  "aviso": "Las normas se parafrasean. 'origen' indica si el CPP nombra la causal (legal_expresa), si proviene de la técnica de litigación (tecnica_litigacion) o si depende del declarante o combina ambas (mixta).",
+  "fuente": "Artículos cotejados con el Código Procesal Penal publicado por el Diario Oficial El Peruano, edición actualizada al 15/12/2026: https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=70003",
+  "causales": [
+    {
+      "codigo": "sugestiva",
+      "nombre": "Sugestiva indebida",
+      "definicion": "La pregunta contiene la respuesta que se busca y se formula cuando esa forma está prohibida, como regla en el examen directo.",
+      "origen": "legal_expresa",
+      "bases": {
+        "acusado": [
+          "art. 88.4 CPP",
+          "art. 376.2.d CPP"
+        ],
+        "testigo": [
+          "art. 170.6 CPP",
+          "art. 378.4 CPP"
+        ],
+        "perito": [
+          "art. 378.4 CPP"
+        ]
+      },
+      "verificar": [
+        "[VERIFICAR] Uso de sugestivas al contraexaminar al acusado: los arts. 88.4 y 376.2.d las prohíben sin distinguir quién pregunta; el art. 170.6 las permite en el contrainterrogatorio, pero regula la declaración del testigo.",
+        "[VERIFICAR] Extensión de la excepción del art. 170.6 al contrainterrogatorio de peritos: la práctica la admite, pero el artículo regula la declaración del testigo."
+      ]
+    },
+    {
+      "codigo": "capciosa",
+      "nombre": "Capciosa",
+      "definicion": "La pregunta engaña o induce a error, por ejemplo con una premisa falsa o una trampa en su redacción.",
+      "origen": "legal_expresa",
+      "bases": {
+        "acusado": [
+          "art. 88.4 CPP",
+          "art. 376.2.d CPP"
+        ],
+        "testigo": [
+          "art. 170.6 CPP",
+          "art. 378.4 CPP"
+        ],
+        "perito": [
+          "art. 378.4 CPP"
+        ]
+      },
+      "verificar": []
+    },
+    {
+      "codigo": "compuesta",
+      "nombre": "Compuesta",
+      "definicion": "La pregunta reúne varios hechos y exige una sola respuesta, de modo que no se sabe qué se afirma o se niega.",
+      "origen": "tecnica_litigacion",
+      "bases": {
+        "acusado": [
+          "art. 376.2.c CPP"
+        ],
+        "testigo": [
+          "art. 376.2.c CPP",
+          "art. 378.2 CPP"
+        ],
+        "perito": [
+          "art. 376.2.c CPP"
+        ]
+      },
+      "verificar": [
+        "[VERIFICAR] El CPP no nombra la pregunta compuesta; el apoyo es la exigencia de preguntas directas y claras (art. 376.2.c)."
+      ]
+    },
+    {
+      "codigo": "ambigua",
+      "nombre": "Ambigua",
+      "definicion": "La pregunta admite varios sentidos o no precisa a qué hecho, persona o momento se refiere.",
+      "origen": "mixta",
+      "bases": {
+        "acusado": [
+          "art. 88.4 CPP",
+          "art. 376.2.c CPP"
+        ],
+        "testigo": [
+          "art. 376.2.c CPP",
+          "art. 378.2 CPP"
+        ],
+        "perito": [
+          "art. 376.2.c CPP"
+        ]
+      },
+      "verificar": [
+        "[VERIFICAR] La prohibición es expresa para el imputado (art. 88.4, cuyo numeral 3 menciona también el juicio). Para testigos y peritos, el apoyo es la exigencia de claridad."
+      ]
+    },
+    {
+      "codigo": "argumentativa",
+      "nombre": "Argumentativa",
+      "definicion": "El abogado discute con el declarante o presenta su propio argumento en vez de pedir información.",
+      "origen": "tecnica_litigacion",
+      "bases": {
+        "acusado": [],
+        "testigo": [],
+        "perito": []
+      },
+      "verificar": []
+    },
+    {
+      "codigo": "conclusiva",
+      "nombre": "Conclusiva",
+      "definicion": "La pregunta pide al declarante una inferencia o conclusión que corresponde a las partes en su alegato o al juez.",
+      "origen": "tecnica_litigacion",
+      "bases": {
+        "acusado": [],
+        "testigo": [
+          "art. 166.1 CPP",
+          "art. 166.3 CPP"
+        ],
+        "perito": [
+          "art. 178.2 CPP"
+        ]
+      },
+      "verificar": [
+        "[VERIFICAR] El art. 178.2 prohíbe los juicios de responsabilidad penal en el informe pericial; aplicarlo a las respuestas orales del perito es una extensión interpretativa."
+      ]
+    },
+    {
+      "codigo": "impertinente",
+      "nombre": "Impertinente",
+      "definicion": "La pregunta no guarda relación con los hechos objeto de prueba ni con la credibilidad del declarante.",
+      "origen": "legal_expresa",
+      "bases": {
+        "acusado": [
+          "art. 376.2.d CPP"
+        ],
+        "testigo": [
+          "art. 170.6 CPP",
+          "art. 378.4 CPP"
+        ],
+        "perito": [
+          "art. 378.4 CPP"
+        ]
+      },
+      "verificar": []
+    },
+    {
+      "codigo": "repetitiva",
+      "nombre": "Repetitiva",
+      "definicion": "La pregunta insiste en algo que el declarante ya respondió, sin necesidad de aclararlo.",
+      "origen": "mixta",
+      "bases": {
+        "acusado": [
+          "art. 376.2.d CPP"
+        ],
+        "testigo": [
+          "art. 376.2.d CPP",
+          "art. 378.2 CPP"
+        ],
+        "perito": []
+      },
+      "verificar": [
+        "[VERIFICAR] La prohibición es expresa para el acusado. Al testigo llega por la remisión del art. 378.2 ('en lo pertinente'); para el perito no hay remisión expresa."
+      ]
+    },
+    {
+      "codigo": "especulativa_opinion",
+      "nombre": "Especulativa u opinión",
+      "definicion": "La pregunta pide adivinar, suponer u opinar sobre algo que el declarante no percibió o que excede su especialidad.",
+      "origen": "mixta",
+      "bases": {
+        "acusado": [],
+        "testigo": [
+          "art. 166.1 CPP",
+          "art. 166.3 CPP"
+        ],
+        "perito": []
+      },
+      "verificar": [
+        "[VERIFICAR] El art. 166.3 exceptúa al testigo técnico; el alcance de sus opiniones se discute en la doctrina."
+      ]
+    },
+    {
+      "codigo": "tergiversacion",
+      "nombre": "Tergiversación de la prueba",
+      "definicion": "La pregunta atribuye a una declaración, un documento o una pericia algo que no dice.",
+      "origen": "tecnica_litigacion",
+      "bases": {
+        "acusado": [
+          "art. 376.2.d CPP"
+        ],
+        "testigo": [
+          "art. 170.6 CPP",
+          "art. 378.4 CPP"
+        ],
+        "perito": [
+          "art. 378.4 CPP"
+        ]
+      },
+      "verificar": [
+        "[VERIFICAR] El CPP no nombra esta causal. Las normas citadas prohíben la pregunta capciosa, en la que suele encuadrarse."
+      ]
+    },
+    {
+      "codigo": "falta_fundamento",
+      "nombre": "Falta de fundamento o acreditación",
+      "definicion": "La pregunta da por cierto un hecho no introducido en juicio o no se acreditó que el declarante pueda conocerlo.",
+      "origen": "tecnica_litigacion",
+      "bases": {
+        "acusado": [],
+        "testigo": [
+          "art. 166.1 CPP",
+          "art. 378.9 CPP"
+        ],
+        "perito": [
+          "art. 378.9 CPP"
+        ]
+      },
+      "verificar": [
+        "[VERIFICAR] El CPP no nombra esta causal. Sirven de apoyo los arts. 166.1 (el testimonio versa sobre lo percibido) y 378.9 (testigos y peritos expresan el origen de su conocimiento)."
+      ]
+    },
+    {
+      "codigo": "ofensiva_presion",
+      "nombre": "Ofensiva o de presión indebida",
+      "definicion": "La pregunta ofende la dignidad del declarante o busca intimidarlo.",
+      "origen": "legal_expresa",
+      "bases": {
+        "acusado": [
+          "art. 88.4 CPP"
+        ],
+        "testigo": [
+          "art. 378.4 CPP"
+        ],
+        "perito": [
+          "art. 378.4 CPP"
+        ]
+      },
+      "verificar": [
+        "[VERIFICAR] El art. 378.4 regula el examen de testigos y peritos. Para el acusado, el apoyo es el art. 88.4, que prohíbe coactarlo; que cubra también la pregunta ofensiva es materia de interpretación."
+      ]
+    }
+  ]
+}

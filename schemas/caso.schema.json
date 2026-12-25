@@ -1,0 +1,269 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "caso.schema.json",
+  "title": "Caso de entrenamiento de objeciones",
+  "description": "Un caso ficticio con 8 a 10 turnos. En cada turno la contraparte del usuario formula una pregunta.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version_esquema", "id", "titulo", "ficticio", "nivel", "calificacion", "rol_usuario",
+    "hechos", "puntos_controvertidos", "teorias", "declarantes", "declaraciones_previas", "turnos"
+  ],
+  "properties": {
+    "version_esquema": { "const": "1.0" },
+    "id": { "$ref": "#/$defs/id" },
+    "titulo": { "$ref": "#/$defs/texto" },
+    "ficticio": { "const": true, "description": "Todos los casos deben ser ficticios." },
+    "nivel": { "enum": ["basico", "intermedio", "avanzado"] },
+    "calificacion": { "$ref": "#/$defs/texto", "description": "Delito imputado." },
+    "rol_usuario": {
+      "enum": ["fiscalia", "defensa"],
+      "description": "Parte que representa el usuario. Todas las preguntas las hace la parte contraria."
+    },
+    "hechos": { "$ref": "#/$defs/listaTextos", "description": "Un elemento por párrafo." },
+    "puntos_controvertidos": { "$ref": "#/$defs/listaTextos" },
+    "teorias": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["fiscalia", "defensa"],
+      "properties": {
+        "fiscalia": { "$ref": "#/$defs/teoria" },
+        "defensa": { "$ref": "#/$defs/teoria" }
+      }
+    },
+    "declarantes": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/declarante" } },
+    "declaraciones_previas": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/declaracionPrevia" } },
+    "turnos": { "type": "array", "minItems": 8, "maxItems": 10, "items": { "$ref": "#/$defs/turno" } }
+  },
+  "$defs": {
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+    "texto": { "type": "string", "minLength": 1 },
+    "listaTextos": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/texto" } },
+    "causal": {
+      "description": "Códigos definidos en data/causales.json.",
+      "enum": [
+        "sugestiva", "capciosa", "compuesta", "ambigua", "argumentativa", "conclusiva",
+        "impertinente", "repetitiva", "especulativa_opinion", "tergiversacion",
+        "falta_fundamento", "ofensiva_presion"
+      ]
+    },
+    "teoria": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["relato", "proposiciones", "debilidades"],
+      "properties": {
+        "relato": { "$ref": "#/$defs/texto" },
+        "proposiciones": { "$ref": "#/$defs/listaTextos", "description": "Proposiciones fácticas que la parte busca acreditar." },
+        "debilidades": { "$ref": "#/$defs/listaTextos" }
+      }
+    },
+    "declarante": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "nombre", "condicion", "ofrecido_por", "descripcion"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "nombre": { "$ref": "#/$defs/texto" },
+        "condicion": { "enum": ["acusado", "testigo", "perito"] },
+        "ofrecido_por": {
+          "enum": ["fiscalia", "defensa", null],
+          "description": "Parte que ofreció al órgano de prueba. Es null para el acusado."
+        },
+        "descripcion": { "$ref": "#/$defs/texto" }
+      },
+      "if": { "properties": { "condicion": { "const": "acusado" } } },
+      "then": { "properties": { "ofrecido_por": { "const": null } } },
+      "else": { "properties": { "ofrecido_por": { "enum": ["fiscalia", "defensa"] } } }
+    },
+    "declaracionPrevia": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "declarante", "documento", "fecha", "fragmentos"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "declarante": { "$ref": "#/$defs/id", "description": "id de un elemento de declarantes." },
+        "documento": { "$ref": "#/$defs/texto" },
+        "fecha": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+        "fragmentos": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["id", "texto"],
+            "properties": {
+              "id": { "$ref": "#/$defs/id" },
+              "texto": { "$ref": "#/$defs/texto", "description": "Fragmento textual, sin comillas." }
+            }
+          }
+        }
+      }
+    },
+    "norma": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["cita", "relacion", "contenido"],
+      "properties": {
+        "cita": { "type": "string", "pattern": "^art\\. \\d+(\\.\\d+)?(\\.[a-z])? (CPP|CP)$", "examples": ["art. 376.2.d CPP"] },
+        "relacion": {
+          "enum": ["expresa", "por_remision", "apoyo"],
+          "description": "expresa: la norma nombra la causal o la regla. por_remision: otra norma la hace aplicable. apoyo: la norma no nombra la causal, pero sirve para argumentarla."
+        },
+        "contenido": { "$ref": "#/$defs/texto", "description": "Paráfrasis de la norma. No es cita textual." }
+      }
+    },
+    "base": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["tipo", "normas", "nota", "verificar"],
+      "properties": {
+        "tipo": {
+          "enum": ["legal_expresa", "tecnica_litigacion", "mixta"],
+          "description": "Origen de la causal o, en una pregunta válida, de la regla que la permite."
+        },
+        "normas": { "type": "array", "items": { "$ref": "#/$defs/norma" } },
+        "nota": { "$ref": "#/$defs/texto" },
+        "verificar": {
+          "type": "array",
+          "description": "Puntos discutidos o dudosos. La interfaz los muestra siempre.",
+          "items": { "type": "string", "pattern": "^\\[VERIFICAR\\] " }
+        }
+      },
+      "if": { "properties": { "tipo": { "const": "legal_expresa" } } },
+      "then": { "properties": { "normas": { "contains": { "properties": { "relacion": { "const": "expresa" } } } } } }
+    },
+    "concepto": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "etiqueta", "obligatorio", "variantes"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "etiqueta": { "$ref": "#/$defs/texto", "description": "Texto que ve el usuario en la retroalimentación." },
+        "obligatorio": { "type": "boolean" },
+        "causales": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/causal" },
+          "description": "Causales a las que se aplica el concepto. Si se omite, se aplica a todas."
+        },
+        "variantes": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string", "pattern": "^[a-z0-9ñ]+( [a-z0-9ñ]+)*$" },
+          "description": "Minúsculas y sin tildes. Basta una variante. Las palabras de hasta 3 letras deben coincidir enteras; las demás, con el inicio de una palabra del texto. Si el texto niega la variante no cuenta, salvo que la variante empiece con una negación (no, nunca, sin, nada, ninguna...)."
+        }
+      }
+    },
+    "opcion": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "texto", "calidad"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "texto": { "$ref": "#/$defs/texto" },
+        "calidad": { "enum": ["solido", "debil", "invalido"] },
+        "causales": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/causal" },
+          "description": "Causales que la opción sustenta. Con otra causal, una opción sólida cuenta como débil."
+        }
+      }
+    },
+    "paseTactico": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["conceptos_clave", "opciones", "justificacion_modelo", "riesgo"],
+      "properties": {
+        "conceptos_clave": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/concepto" } },
+        "opciones": { "type": "array", "minItems": 3, "maxItems": 4, "items": { "$ref": "#/$defs/opcion" } },
+        "justificacion_modelo": { "$ref": "#/$defs/texto" },
+        "riesgo": { "$ref": "#/$defs/texto", "description": "Lo que se arriesga al dejar pasar la pregunta." }
+      }
+    },
+    "turno": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id", "declarante", "tipo_examen", "contexto", "pregunta", "es_objetable", "causal_principal",
+        "causales_alternativas", "base", "admite_pase_tactico", "pase_tactico", "conceptos_clave",
+        "opciones_fundamento", "fundamento_modelo", "explicacion", "decision_juez", "respuesta", "referencias"
+      ],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "declarante": { "$ref": "#/$defs/id", "description": "id de un elemento de declarantes." },
+        "tipo_examen": { "enum": ["directo", "contrainterrogatorio"] },
+        "contexto": { "$ref": "#/$defs/texto", "description": "Lo que ya se dijo en audiencia. Lo ve el usuario y no debe revelar la solución." },
+        "pregunta": { "$ref": "#/$defs/texto" },
+        "es_objetable": { "type": "boolean" },
+        "causal_principal": { "anyOf": [{ "$ref": "#/$defs/causal" }, { "type": "null" }] },
+        "causales_alternativas": {
+          "type": "array",
+          "description": "Causales que también puntúan como correctas.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["causal", "motivo"],
+            "properties": {
+              "causal": { "$ref": "#/$defs/causal" },
+              "motivo": { "$ref": "#/$defs/texto" }
+            }
+          }
+        },
+        "base": { "$ref": "#/$defs/base" },
+        "admite_pase_tactico": { "type": "boolean" },
+        "pase_tactico": { "anyOf": [{ "$ref": "#/$defs/paseTactico" }, { "type": "null" }] },
+        "conceptos_clave": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/concepto" },
+          "description": "En preguntas válidas describen por qué la pregunta procede: sirven para la reescritura tras una objeción indebida."
+        },
+        "opciones_fundamento": { "type": "array", "minItems": 3, "maxItems": 5, "items": { "$ref": "#/$defs/opcion" } },
+        "fundamento_modelo": { "$ref": "#/$defs/texto" },
+        "explicacion": { "$ref": "#/$defs/texto" },
+        "decision_juez": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["resultado", "motivacion"],
+          "properties": {
+            "resultado": { "enum": ["ha_lugar", "no_ha_lugar"] },
+            "motivacion": { "$ref": "#/$defs/texto" }
+          }
+        },
+        "respuesta": { "$ref": "#/$defs/texto", "description": "Lo que contesta el declarante si la pregunta procede o nadie la objeta." },
+        "referencias": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/id" },
+          "description": "ids de fragmentos de declaraciones previas útiles para el turno."
+        }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "es_objetable": { "const": true } } },
+          "then": {
+            "properties": {
+              "causal_principal": { "$ref": "#/$defs/causal" },
+              "decision_juez": { "properties": { "resultado": { "const": "ha_lugar" } } },
+              "opciones_fundamento": { "contains": { "properties": { "calidad": { "const": "solido" } } } }
+            }
+          },
+          "else": {
+            "properties": {
+              "causal_principal": { "type": "null" },
+              "causales_alternativas": { "maxItems": 0 },
+              "admite_pase_tactico": { "const": false },
+              "decision_juez": { "properties": { "resultado": { "const": "no_ha_lugar" } } },
+              "opciones_fundamento": { "items": { "properties": { "calidad": { "const": "invalido" } } } }
+            }
+          }
+        },
+        {
+          "if": { "properties": { "admite_pase_tactico": { "const": true } } },
+          "then": { "properties": { "pase_tactico": { "$ref": "#/$defs/paseTactico" } } },
+          "else": { "properties": { "pase_tactico": { "type": "null" } } }
+        }
+      ]
+    }
+  }
+}
